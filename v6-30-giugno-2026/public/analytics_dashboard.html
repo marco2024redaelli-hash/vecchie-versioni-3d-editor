@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DECA Analytics Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+    <style>
+        :root {
+            --bg-primary: #0c0e14;
+            --bg-secondary: #141620;
+            --bg-tertiary: #1c1f2e;
+            --bg-elevated: #232738;
+            --border: #2a2e42;
+            --text-primary: #eaedf3;
+            --text-secondary: #8b90a0;
+            --text-muted: #555a6e;
+            --accent: #4ecca3;
+            --accent-hover: #3ba88c;
+            --accent-dim: rgba(78,204,163,0.12);
+            --danger: #e94560;
+            --warning: #e8a838;
+            --blue: #4a9eff;
+            --radius: 6px;
+            --radius-lg: 10px;
+            --shadow: 0 4px 24px rgba(0,0,0,0.5);
+            --font: 'Inter', 'Segoe UI', system-ui, sans-serif;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: var(--font);
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            min-height: 100vh;
+        }
+
+        /* Header */
+        .header {
+            background: var(--bg-secondary);
+            border-bottom: 1px solid var(--border);
+            padding: 16px 32px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .header h1 { font-size: 18px; font-weight: 700; }
+        .header h1 span { color: var(--accent); }
+        .header-actions { display: flex; gap: 8px; align-items: center; }
+        .header-actions a, .header-actions button {
+            background: var(--bg-tertiary); color: var(--text-primary);
+            border: 1px solid var(--border); padding: 8px 16px;
+            border-radius: var(--radius); font-size: 12px; font-weight: 500;
+            text-decoration: none; cursor: pointer; font-family: var(--font);
+            transition: all 0.15s;
+        }
+        .header-actions a:hover, .header-actions button:hover {
+            border-color: var(--accent); color: var(--accent);
+        }
+        .header-actions .btn-accent {
+            background: var(--accent); border-color: var(--accent);
+            color: var(--bg-primary); font-weight: 600;
+        }
+
+        /* Stats row */
+        .stats-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+            padding: 24px 32px;
+        }
+        .stat-card {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 3px;
+        }
+        .stat-card.accent::before { background: var(--accent); }
+        .stat-card.blue::before { background: var(--blue); }
+        .stat-card.warning::before { background: var(--warning); }
+        .stat-card.danger::before { background: var(--danger); }
+        .stat-card.purple::before { background: #a855f7; }
+        .stat-value {
+            font-size: 32px; font-weight: 700;
+            margin-bottom: 4px;
+        }
+        .stat-card.accent .stat-value { color: var(--accent); }
+        .stat-card.blue .stat-value { color: var(--blue); }
+        .stat-card.warning .stat-value { color: var(--warning); }
+        .stat-card.danger .stat-value { color: var(--danger); }
+        .stat-card.purple .stat-value { color: #a855f7; }
+        .stat-label {
+            font-size: 11px; text-transform: uppercase;
+            letter-spacing: 1px; color: var(--text-muted);
+            font-weight: 600;
+        }
+        .stat-sub {
+            font-size: 11px; color: var(--text-secondary);
+            margin-top: 8px;
+        }
+
+        /* Grid layout */
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            padding: 0 32px 32px;
+        }
+        .panel {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 20px;
+            overflow: hidden;
+        }
+        .panel.full { grid-column: 1 / -1; }
+        .panel h2 {
+            font-size: 13px; text-transform: uppercase;
+            letter-spacing: 1.5px; color: var(--accent);
+            font-weight: 600; margin-bottom: 16px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--border);
+        }
+        .chart-container {
+            position: relative;
+            height: 280px;
+        }
+
+        /* Tables */
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 12px;
+        }
+        .data-table th {
+            text-align: left;
+            padding: 8px 12px;
+            color: var(--text-muted);
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-weight: 600;
+            border-bottom: 1px solid var(--border);
+        }
+        .data-table td {
+            padding: 10px 12px;
+            border-bottom: 1px solid rgba(42,46,66,0.5);
+            color: var(--text-primary);
+        }
+        .data-table tr:hover td { background: var(--bg-tertiary); }
+
+        /* Tags */
+        .tag {
+            display: inline-block; font-size: 9px; font-weight: 600;
+            padding: 2px 6px; border-radius: 3px; text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .tag-positivo { background: rgba(76,175,80,0.2); color: #66bb6a; }
+        .tag-problema { background: rgba(233,69,96,0.2); color: #e94560; }
+        .tag-suggerimento { background: rgba(245,158,11,0.2); color: #f59e0b; }
+        .tag-prezzo { background: rgba(168,85,247,0.2); color: #a855f7; }
+        .tag-materiali { background: rgba(59,130,246,0.2); color: #3b82f6; }
+        .tag-design { background: rgba(236,72,153,0.2); color: #ec4899; }
+        .tag-logistica { background: rgba(234,179,8,0.2); color: #eab308; }
+
+        /* Vote bar */
+        .vote-bar {
+            display: flex; align-items: center; gap: 8px;
+        }
+        .vote-bar-fill {
+            flex: 1; height: 6px;
+            background: var(--bg-primary);
+            border-radius: 3px;
+            overflow: hidden;
+        }
+        .vote-bar-fill div {
+            height: 100%;
+            border-radius: 3px;
+            transition: width 0.3s;
+        }
+        .vote-score {
+            font-size: 14px; font-weight: 700;
+            min-width: 30px; text-align: right;
+        }
+
+        /* Progress bar */
+        .progress-bar {
+            width: 100%; height: 8px;
+            background: var(--bg-primary);
+            border-radius: 4px;
+            overflow: hidden;
+            margin-top: 4px;
+        }
+        .progress-bar div {
+            height: 100%; border-radius: 4px;
+        }
+
+        /* Funnel */
+        .funnel-step {
+            display: flex; align-items: center; gap: 12px;
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(42,46,66,0.3);
+        }
+        .funnel-step:last-child { border-bottom: none; }
+        .funnel-num {
+            font-size: 24px; font-weight: 700;
+            min-width: 60px; text-align: right;
+        }
+        .funnel-label { font-size: 13px; color: var(--text-secondary); flex: 1; }
+        .funnel-pct { font-size: 12px; font-weight: 600; }
+
+        /* Loading */
+        .loading {
+            text-align: center; padding: 40px;
+            color: var(--text-muted); font-size: 13px;
+        }
+        .loading::before {
+            content: '';
+            display: block;
+            width: 32px; height: 32px;
+            border: 3px solid var(--border);
+            border-top-color: var(--accent);
+            border-radius: 50%;
+            margin: 0 auto 12px;
+            animation: spin 0.8s linear infinite;
+        }
+        @keyframes spin { to { transform: rotate(360deg); } }
+
+        /* Revenue card */
+        .revenue-big {
+            font-size: 42px; font-weight: 700;
+            color: var(--accent);
+            margin: 12px 0;
+        }
+        .revenue-sub { font-size: 12px; color: var(--text-secondary); }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .dashboard-grid { grid-template-columns: 1fr; }
+            .stats-row { grid-template-columns: repeat(2, 1fr); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1><span>DECA</span> Analytics Dashboard</h1>
+    <div class="header-actions">
+        <span id="file-indicator" style="font-size:11px;color:var(--text-muted);"></span>
+        <button onclick="loadAllData()" class="btn-accent">Aggiorna Dati</button>
+        <a href="glb_editor.html">Torna all'Editor</a>
+        <a href="index.html">Home</a>
+    </div>
+</div>
+
+<!-- Stats Row -->
+<div class="stats-row">
+    <div class="stat-card accent">
+        <div class="stat-value" id="stat-sessions">-</div>
+        <div class="stat-label">Sessioni totali</div>
+        <div class="stat-sub" id="stat-sessions-sub"></div>
+    </div>
+    <div class="stat-card blue">
+        <div class="stat-value" id="stat-interactions">-</div>
+        <div class="stat-label">Interazioni totali</div>
+        <div class="stat-sub" id="stat-interactions-sub"></div>
+    </div>
+    <div class="stat-card warning">
+        <div class="stat-value" id="stat-avg-depth">-</div>
+        <div class="stat-label">Profondita media</div>
+        <div class="stat-sub">Pannelli visitati per sessione</div>
+    </div>
+    <div class="stat-card danger">
+        <div class="stat-value" id="stat-avg-duration">-</div>
+        <div class="stat-label">Durata media sessione</div>
+        <div class="stat-sub" id="stat-duration-sub"></div>
+    </div>
+    <div class="stat-card purple">
+        <div class="stat-value" id="stat-revenue">-</div>
+        <div class="stat-label">Valore medio configurazione</div>
+        <div class="stat-sub">Proiezione basata su componenti</div>
+    </div>
+</div>
+
+<!-- Dashboard Grid -->
+<div class="dashboard-grid">
+
+    <!-- 0. Preventivi (in cima) -->
+    <div class="panel full">
+        <h2>Richieste Preventivo</h2>
+        <div id="preventivi-stats" style="display:flex;gap:24px;margin-bottom:12px;font-size:12px;color:var(--text-secondary);">
+            <span>Totali: <b id="prev-total" style="color:var(--accent);font-size:16px;">0</b></span>
+            <span>Con conversazione DecAI: <b id="prev-with-chat" style="color:var(--blue);font-size:16px;">0</b></span>
+            <span>Ultimi 7gg: <b id="prev-7d" style="color:var(--warning);font-size:16px;">0</b></span>
+        </div>
+        <div id="preventivi-list" style="max-height:560px;overflow-y:auto;font-size:12px;">
+            <p style="color:var(--text-muted);">Caricamento...</p>
+        </div>
+    </div>
+
+    <!-- 1. Site Visits -->
+    <div class="panel">
+        <h2>Visite al Sito</h2>
+        <div id="visits-stats" style="display:flex;gap:24px;margin-bottom:12px;font-size:12px;color:var(--text-secondary);">
+            <span>Totali: <b id="visits-total" style="color:var(--accent);font-size:16px;">0</b></span>
+            <span>Unici: <b id="visits-unique" style="color:var(--blue);font-size:16px;">0</b></span>
+            <span>Ultimi 7gg: <b id="visits-7d" style="color:var(--warning);font-size:16px;">0</b></span>
+        </div>
+        <div class="chart-container">
+            <canvas id="chart-visits"></canvas>
+        </div>
+    </div>
+
+    <!-- 2. Visitors List -->
+    <div class="panel">
+        <h2>Chi ha Visitato il Sito</h2>
+        <div id="visitors-list" style="max-height:360px;overflow-y:auto;font-size:12px;">
+            <p style="color:var(--text-muted);">Caricamento...</p>
+        </div>
+    </div>
+
+    <!-- 3. Abandonment Funnel -->
+    <div class="panel">
+        <h2>Analisi Abbandono (Funnel)</h2>
+        <div id="funnel-container">
+            <div class="loading">Caricamento dati...</div>
+        </div>
+    </div>
+
+    <!-- 4. Interaction Depth -->
+    <div class="panel">
+        <h2>Profondita di Interazione</h2>
+        <div class="chart-container">
+            <canvas id="chart-depth"></canvas>
+        </div>
+    </div>
+
+    <!-- 5. Sentiment by Category -->
+    <div class="panel full">
+        <h2>Analisi Semantica & Sentiment per Categoria</h2>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;">
+            <div class="chart-container">
+                <canvas id="chart-sentiment-cat"></canvas>
+            </div>
+            <div id="category-breakdown">
+                <div class="loading">Caricamento...</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 6. Feature Request Ranking -->
+    <div class="panel full">
+        <h2>Feature Request Ranking (per voti)</h2>
+        <div id="fr-ranking-container">
+            <div class="loading">Caricamento...</div>
+        </div>
+    </div>
+
+    <!-- 7. Revenue Projection -->
+    <div class="panel">
+        <h2>Simulazione di Vendita</h2>
+        <div id="revenue-container">
+            <div class="loading">Caricamento...</div>
+        </div>
+    </div>
+
+    <!-- 8. Heatmap Top Zones -->
+    <div class="panel">
+        <h2>Zone di Maggiore Interazione (Top Click)</h2>
+        <div id="heatmap-zones-container">
+            <div class="loading">Caricamento...</div>
+        </div>
+    </div>
+
+</div>
+
+<!-- Auth gate overlay -->
+<div id="auth-gate" style="display:none;position:fixed;inset:0;background:var(--bg-primary);z-index:9999;align-items:center;justify-content:center;flex-direction:column;padding:20px;text-align:center;">
+    <h2 style="font-size:24px;font-weight:700;margin-bottom:12px;">DECA Analytics Dashboard</h2>
+    <p id="auth-gate-msg" style="color:var(--text-secondary);font-size:14px;margin-bottom:28px;max-width:460px;line-height:1.5;">Accesso riservato. Esegui l'accesso con il tuo account Google per continuare.</p>
+    <button id="btn-google-signin" style="display:flex;align-items:center;gap:10px;background:#fff;color:#0c0e14;border:none;padding:12px 24px;border-radius:8px;font-weight:600;font-size:14px;cursor:pointer;font-family:var(--font);box-shadow:0 4px 16px rgba(0,0,0,0.4);">
+        <svg width="18" height="18" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09 0-.73.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+        Accedi con Google
+    </button>
+    <a href="index.html" style="margin-top:20px;color:var(--text-muted);font-size:12px;text-decoration:none;">&larr; Torna alla home</a>
+</div>
+
+<!-- Firebase SDK -->
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+<script>
+    const ADMIN_EMAIL = 'marco2024redaelli@gmail.com';
+    const firebaseConfig = {
+        apiKey: "AIzaSyDAIP5BiNwbwvCYE5Dc2l8vlTbUVRCV3R4",
+        authDomain: "glb-3d-editor.firebaseapp.com",
+        projectId: "glb-3d-editor",
+        storageBucket: "glb-3d-editor.firebasestorage.app",
+        messagingSenderId: "1080250067495",
+        appId: "1:1080250067495:web:cdcd2dbfe2a81867c87c02"
+    };
+    firebase.initializeApp(firebaseConfig);
+    const db = firebase.firestore();
+    const auth = firebase.auth();
+
+    // --- Auth gate ---
+    const authGate = document.getElementById('auth-gate');
+    const authGateMsg = document.getElementById('auth-gate-msg');
+    function showGate(msg) {
+        authGateMsg.textContent = msg;
+        authGate.style.display = 'flex';
+        document.body.style.overflow = 'hidden';
+    }
+    function hideGate() {
+        authGate.style.display = 'none';
+        document.body.style.overflow = '';
+    }
+    document.getElementById('btn-google-signin').addEventListener('click', async () => {
+        try {
+            const provider = new firebase.auth.GoogleAuthProvider();
+            await auth.signInWithPopup(provider);
+        } catch (e) {
+            showGate('Errore durante il login: ' + (e.message || e));
+        }
+    });
+    let authResolved = false;
+    auth.onAuthStateChanged(user => {
+        authResolved = true;
+        if (!user) {
+            showGate('Accesso riservato. Esegui l\'accesso con il tuo account Google per continuare.');
+            return;
+        }
+        if (user.email !== ADMIN_EMAIL) {
+            showGate('Accesso non autorizzato per l\'account ' + (user.email || '') + '. Questa area è riservata all\'amministratore.');
+            setTimeout(() => auth.signOut(), 100);
+            return;
+        }
+        hideGate();
+        loadAllData();
+    });
+    // Mostra gate se auth non risolto entro 2s (caso offline/errore)
+    setTimeout(() => { if (!authResolved) showGate('Accesso riservato. Esegui l\'accesso con il tuo account Google per continuare.'); }, 2000);
+
+    // --- State ---
+    let sessions = [];
+    let visits = [];
+    let preventivi = [];
+    let feedbackData = { annotations: [], featureRequests: [] };
+    const urlParams = new URLSearchParams(window.location.search);
+    const filterFile = urlParams.get('file') || '';
+
+    document.getElementById('file-indicator').textContent = filterFile
+        ? 'Modello: ' + filterFile
+        : 'Tutti i modelli';
+
+    // --- Component Prices (configurabile) ---
+    const COMPONENT_PRICES = {
+        color: { default: 0, '#ff0000': 15, '#0000ff': 15, '#ffffff': 5, '#000000': 5 },
+        metalness: { base: 0, premium: 25 }, // >0.7 = premium
+        roughness: { base: 0, lucido: 20 },  // <0.3 = lucido
+        opacity: { base: 0, trasparente: 30 }, // <0.8 = trasparente
+        wireframe: { base: 0, active: 10 }
+    };
+
+    function estimateConfigValue(configChanges) {
+        let value = 50; // base price
+        const lastValues = {};
+        configChanges.forEach(c => {
+            lastValues[c.property] = c.value;
+        });
+        if (lastValues.color) {
+            value += COMPONENT_PRICES.color[lastValues.color] || 10;
+        }
+        if (lastValues.metalness > 0.7) value += COMPONENT_PRICES.metalness.premium;
+        if (lastValues.roughness < 0.3) value += COMPONENT_PRICES.roughness.lucido;
+        if (lastValues.opacity < 0.8) value += COMPONENT_PRICES.opacity.trasparente;
+        if (lastValues.wireframe) value += COMPONENT_PRICES.wireframe.active;
+        return value;
+    }
+
+    // --- Load All Data ---
+    async function loadAllData() {
+        try {
+            // Load analytics sessions
+            let query = db.collection('analytics_sessions').orderBy('updatedAt', 'desc').limit(200);
+            const sessSnap = await query.get();
+            sessions = [];
+            sessSnap.forEach(doc => sessions.push(doc.data()));
+
+            if (filterFile) {
+                sessions = sessions.filter(s => s.fileName === filterFile);
+            }
+
+            // Load site visits (no orderBy — docs with pending serverTimestamp would be excluded)
+            try {
+                const visitsSnap = await db.collection('site_visits').limit(500).get();
+                visits = [];
+                visitsSnap.forEach(doc => visits.push(doc.data()));
+            } catch (e) {
+                console.warn('site_visits load failed', e);
+                visits = [];
+            }
+
+            // Load preventivi
+            try {
+                const prevSnap = await db.collection('preventivi').orderBy('createdAt', 'desc').limit(200).get();
+                preventivi = [];
+                prevSnap.forEach(doc => preventivi.push({ id: doc.id, ...doc.data() }));
+            } catch (e) {
+                console.warn('preventivi load failed', e);
+                preventivi = [];
+            }
+
+            // Load feedback data
+            const fbSnap = await db.collection('model_feedback').limit(100).get();
+            feedbackData = { annotations: [], featureRequests: [] };
+            fbSnap.forEach(doc => {
+                const d = doc.data();
+                if (filterFile && d.fileName !== filterFile) return;
+                if (d.annotations) feedbackData.annotations.push(...d.annotations);
+                if (d.featureRequests) feedbackData.featureRequests.push(...d.featureRequests);
+            });
+
+            renderAll();
+        } catch (e) {
+            console.error('Error loading data:', e);
+            document.querySelectorAll('.loading').forEach(el => {
+                el.textContent = 'Errore caricamento: ' + e.message;
+            });
+        }
+    }
+
+    // --- Render Everything ---
+    function renderAll() {
+        renderStats();
+        renderVisitsChart();
+        renderVisitorsList();
+        renderPreventivi();
+        renderFunnel();
+        renderDepthChart();
+        renderSentimentCategory();
+        renderFeatureRanking();
+        renderRevenue();
+        renderHeatmapZones();
+    }
+
+    // --- 1. Stats ---
+    function renderStats() {
+        const totalSessions = sessions.length;
+        const totalInteractions = sessions.reduce((a, s) => a + (s.interactionCount || 0), 0);
+        const avgDepth = totalSessions > 0
+            ? (sessions.reduce((a, s) => a + (s.maxDepth || 0), 0) / totalSessions).toFixed(1)
+            : '0';
+        const avgDuration = totalSessions > 0
+            ? sessions.reduce((a, s) => a + (s.sessionDuration || 0), 0) / totalSessions
+            : 0;
+        const avgDurMin = (avgDuration / 60000).toFixed(1);
+
+        document.getElementById('stat-sessions').textContent = totalSessions;
+        document.getElementById('stat-sessions-sub').textContent =
+            sessions.length > 0 ? 'Ultimo: ' + new Date(sessions[0].updatedAt).toLocaleDateString('it') : '';
+        document.getElementById('stat-interactions').textContent = totalInteractions;
+        document.getElementById('stat-interactions-sub').textContent =
+            totalSessions > 0 ? 'Media: ' + (totalInteractions / totalSessions).toFixed(0) + ' per sessione' : '';
+        document.getElementById('stat-avg-depth').textContent = avgDepth;
+        document.getElementById('stat-avg-duration').textContent = avgDurMin + ' min';
+        document.getElementById('stat-duration-sub').textContent =
+            totalSessions > 0 ? 'Max: ' + (Math.max(...sessions.map(s => s.sessionDuration || 0)) / 60000).toFixed(1) + ' min' : '';
+
+        // Revenue
+        let totalRevenue = 0;
+        let revenueCount = 0;
+        sessions.forEach(s => {
+            if (s.configChanges && s.configChanges.length > 0) {
+                totalRevenue += estimateConfigValue(s.configChanges);
+                revenueCount++;
+            }
+        });
+        const avgRevenue = revenueCount > 0 ? (totalRevenue / revenueCount).toFixed(0) : '0';
+        document.getElementById('stat-revenue').textContent = avgRevenue + ' EUR';
+    }
+
+    // --- 2. Visits Chart (last 14 days) ---
+    function visitTs(v) {
+        const t = v.timestamp;
+        if (!t) return 0;
+        if (typeof t === 'number') return t;
+        if (t.toMillis) return t.toMillis();
+        if (t.seconds) return t.seconds * 1000;
+        return new Date(t).getTime() || 0;
+    }
+    function renderVisitsChart() {
+        const days = 14;
+        const now = new Date();
+        now.setHours(0,0,0,0);
+        const buckets = [];
+        for (let i = days - 1; i >= 0; i--) {
+            const d = new Date(now); d.setDate(now.getDate() - i);
+            buckets.push({ date: d, label: d.toLocaleDateString('it', { day:'2-digit', month:'2-digit' }), count: 0 });
+        }
+        visits.forEach(v => {
+            const ts = visitTs(v);
+            if (!ts) return;
+            const d = new Date(ts); d.setHours(0,0,0,0);
+            const idx = buckets.findIndex(b => b.date.getTime() === d.getTime());
+            if (idx >= 0) buckets[idx].count++;
+        });
+
+        const total = visits.length;
+        const uniqueKey = v => v.userId || v.userEmail || v.sessionId || 'anon';
+        const unique = new Set(visits.map(uniqueKey)).size;
+        const sevenDaysAgo = Date.now() - 7 * 86400000;
+        const last7 = visits.filter(v => visitTs(v) >= sevenDaysAgo).length;
+        document.getElementById('visits-total').textContent = total;
+        document.getElementById('visits-unique').textContent = unique;
+        document.getElementById('visits-7d').textContent = last7;
+
+        const ctx = document.getElementById('chart-visits').getContext('2d');
+        if (window._chartVisits) window._chartVisits.destroy();
+        window._chartVisits = new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: buckets.map(b => b.label),
+                datasets: [{
+                    label: 'Visite',
+                    data: buckets.map(b => b.count),
+                    borderColor: '#4ecca3',
+                    backgroundColor: 'rgba(78,204,163,0.18)',
+                    borderWidth: 2,
+                    fill: true,
+                    tension: 0.3,
+                    pointRadius: 3,
+                    pointBackgroundColor: '#4ecca3'
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: { legend: { display: false } },
+                scales: {
+                    x: { grid: { color: 'rgba(42,46,66,0.5)' }, ticks: { color: '#8b90a0', font: { size: 10 } } },
+                    y: { beginAtZero: true, grid: { color: 'rgba(42,46,66,0.5)' }, ticks: { color: '#8b90a0', stepSize: 1, precision: 0 } }
+                }
+            }
+        });
+    }
+
+    // --- 3. Visitors List ---
+    function renderVisitorsList() {
+        const container = document.getElementById('visitors-list');
+        if (visits.length === 0) {
+            container.innerHTML = '<p style="color:var(--text-muted);">Nessuna visita registrata.</p>';
+            return;
+        }
+        const byUser = new Map();
+        visits.forEach(v => {
+            const key = v.userId || v.userEmail || v.sessionId || 'anon-' + (v.userAgent || '').slice(0,30);
+            const entry = byUser.get(key) || { label: '', email: '', count: 0, lastVisit: 0, anonymous: !v.userEmail };
+            if (v.userEmail) { entry.label = v.userName || v.userEmail; entry.email = v.userEmail; entry.anonymous = false; }
+            else if (!entry.label) { entry.label = 'Visitatore anonimo'; entry.anonymous = true; }
+            entry.count++;
+            const ts = visitTs(v);
+            if (ts > entry.lastVisit) entry.lastVisit = ts;
+            byUser.set(key, entry);
+        });
+        const rows = [...byUser.values()].sort((a, b) => b.lastVisit - a.lastVisit);
+        container.innerHTML = rows.map(r => {
+            const when = r.lastVisit ? new Date(r.lastVisit).toLocaleString('it', { day:'2-digit', month:'2-digit', year:'numeric', hour:'2-digit', minute:'2-digit' }) : '-';
+            const dotColor = r.anonymous ? 'var(--text-muted)' : 'var(--accent)';
+            const label = r.anonymous ? 'Visitatore anonimo' : r.label;
+            const subtitle = r.anonymous ? '' : (r.email && r.email !== r.label ? r.email : '');
+            return '<div style="display:flex;align-items:center;gap:12px;padding:10px 8px;border-bottom:1px solid var(--border);">' +
+                '<span style="width:8px;height:8px;border-radius:50%;background:' + dotColor + ';flex-shrink:0;"></span>' +
+                '<div style="flex:1;min-width:0;">' +
+                  '<div style="color:var(--text-primary);font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">' + label + '</div>' +
+                  (subtitle ? '<div style="color:var(--text-muted);font-size:11px;">' + subtitle + '</div>' : '') +
+                '</div>' +
+                '<div style="text-align:right;flex-shrink:0;">' +
+                  '<div style="color:var(--text-secondary);">' + r.count + ' visit' + (r.count===1?'a':'e') + '</div>' +
+                  '<div style="color:var(--text-muted);font-size:10px;">' + when + '</div>' +
+                '</div>' +
+                '</div>';
+        }).join('');
+    }
+
+    // --- Preventivi ---
+    function prevTs(p) {
+        const t = p.createdAt;
+        if (!t) return 0;
+        if (typeof t === 'number') return t;
+        if (t.toMillis) return t.toMillis();
+        if (t.seconds) return t.seconds * 1000;
+        return new Date(t).getTime() || 0;
+    }
+    function escapeHtml(s) {
+        return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    }
+    function renderPreventivi() {
+        const container = document.getElementById('preventivi-list');
+        document.getElementById('prev-total').textContent = preventivi.length;
+        document.getElementById('prev-with-chat').textContent = preventivi.filter(p => p.hasConversation).length;
+        const sevenDaysAgo = Date.now() - 7 * 86400000;
+        document.getElementById('prev-7d').textContent = preventivi.filter(p => prevTs(p) >= sevenDaysAgo).length;
+
+        if (preventivi.length === 0) {
+            container.innerHTML = '<p style="color:var(--text-muted);">Nessuna richiesta preventivo registrata.</p>';
+            return;
+        }
+
+        container.innerHTML = preventivi.map((p, idx) => {
+            const ts = prevTs(p);
+            const when = ts ? new Date(ts).toLocaleString('it', { day:'2-digit', month:'2-digit', year:'numeric', hour:'2-digit', minute:'2-digit' }) : '-';
+            const codes = (p.objectCodes || []).slice(0, 6);
+            const codesHtml = codes.map(c => '<span style="background:var(--bg-elevated);padding:2px 8px;border-radius:10px;font-family:monospace;font-size:10px;color:var(--text-primary);">' + escapeHtml(c) + '</span>').join(' ');
+            const more = (p.objectCodes || []).length > 6 ? '<span style="color:var(--text-muted);font-size:10px;">+' + ((p.objectCodes || []).length - 6) + '</span>' : '';
+            const originBadge = p.origin === 'decai_chat'
+                ? '<span style="background:rgba(59,130,246,0.18);color:var(--blue);padding:2px 8px;border-radius:10px;font-size:10px;">via DecAI</span>'
+                : '<span style="background:rgba(78,204,163,0.15);color:var(--accent);padding:2px 8px;border-radius:10px;font-size:10px;">via modal</span>';
+            const userLine = p.userEmail || p.contactEmail || 'Anonimo';
+            const chatBadge = p.hasConversation
+                ? '<span style="background:rgba(232,168,56,0.18);color:var(--warning);padding:2px 8px;border-radius:10px;font-size:10px;">💬 ' + (p.conversationTurns || (p.conversation || []).length) + ' turni</span>'
+                : '<span style="color:var(--text-muted);font-size:10px;">senza chat</span>';
+            const convId = 'prev-conv-' + idx;
+
+            const transcriptHtml = (p.conversation && p.conversation.length > 0)
+                ? p.conversation.map(m => {
+                    const role = m.role === 'user' ? 'UTENTE' : 'DECAI';
+                    const color = m.role === 'user' ? 'var(--accent)' : 'var(--blue)';
+                    return '<div style="margin:6px 0;padding:8px 10px;background:var(--bg-primary);border-left:2px solid ' + color + ';border-radius:4px;">' +
+                           '<div style="font-size:10px;font-weight:600;color:' + color + ';margin-bottom:2px;">' + role + '</div>' +
+                           '<div style="font-size:11px;color:var(--text-primary);white-space:pre-wrap;">' + escapeHtml(m.content || '') + '</div>' +
+                           '</div>';
+                }).join('')
+                : '<p style="color:var(--text-muted);font-size:11px;font-style:italic;">Nessuna conversazione registrata.</p>';
+
+            const notesHtml = p.notes
+                ? '<div style="margin-top:8px;padding:8px 10px;background:var(--bg-primary);border-radius:4px;font-size:11px;"><b style="color:var(--warning);">Note:</b> ' + escapeHtml(p.notes) + '</div>'
+                : '';
+
+            return '<div style="border:1px solid var(--border);border-radius:var(--radius);padding:12px 14px;margin-bottom:10px;background:var(--bg-tertiary);">' +
+                '<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;">' +
+                  '<div style="flex:1;min-width:220px;">' +
+                    '<div style="font-weight:600;color:var(--text-primary);margin-bottom:4px;">' + escapeHtml(p.projectName || 'Progetto') + '</div>' +
+                    '<div style="font-size:11px;color:var(--text-secondary);">' + escapeHtml(userLine) + ' &middot; ' + escapeHtml(when) + '</div>' +
+                  '</div>' +
+                  '<div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">' + originBadge + chatBadge + '</div>' +
+                '</div>' +
+                (codesHtml ? '<div style="margin-top:8px;display:flex;gap:4px;flex-wrap:wrap;align-items:center;">' + codesHtml + ' ' + more + '</div>' : '') +
+                notesHtml +
+                '<button data-target="' + convId + '" class="prev-toggle" style="margin-top:10px;background:none;border:1px solid var(--border);color:var(--text-secondary);padding:4px 10px;border-radius:var(--radius);font-size:10px;cursor:pointer;font-family:var(--font);">Mostra conversazione &darr;</button>' +
+                '<div id="' + convId + '" style="display:none;margin-top:8px;padding-top:8px;border-top:1px solid var(--border);">' + transcriptHtml + '</div>' +
+                '</div>';
+        }).join('');
+
+        container.querySelectorAll('.prev-toggle').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const target = document.getElementById(btn.dataset.target);
+                if (!target) return;
+                const open = target.style.display !== 'none';
+                target.style.display = open ? 'none' : 'block';
+                btn.innerHTML = open ? 'Mostra conversazione &darr;' : 'Nascondi conversazione &uarr;';
+            });
+        });
+    }
+
+    // --- 4. Abandonment Funnel ---
+    function renderFunnel() {
+        const container = document.getElementById('funnel-container');
+        const total = sessions.length;
+        if (total === 0) {
+            container.innerHTML = '<p style="color:var(--text-muted);font-size:12px;">Nessuna sessione registrata.</p>';
+            return;
+        }
+
+        const opened = total;
+        const interacted = sessions.filter(s => (s.interactionCount || 0) > 0).length;
+        const configured = sessions.filter(s => (s.configChanges || []).length > 0).length;
+        const deepEngaged = sessions.filter(s => (s.maxDepth || 0) >= 3).length;
+        const longSession = sessions.filter(s => (s.sessionDuration || 0) > 120000).length; // >2min
+
+        const steps = [
+            { label: 'Aperto il viewer', count: opened, color: '#4ecca3' },
+            { label: 'Interazione (click/selezione)', count: interacted, color: '#4a9eff' },
+            { label: 'Configurazione (materiale/colore)', count: configured, color: '#e8a838' },
+            { label: 'Engagement profondo (3+ pannelli)', count: deepEngaged, color: '#a855f7' },
+            { label: 'Sessione >2 min', count: longSession, color: '#e94560' }
+        ];
+
+        container.innerHTML = steps.map((s, i) => {
+            const pct = ((s.count / opened) * 100).toFixed(0);
+            const dropoff = i > 0 ? (((steps[i - 1].count - s.count) / steps[i - 1].count) * 100).toFixed(0) : 0;
+            return `
+                <div class="funnel-step">
+                    <div class="funnel-num" style="color:${s.color}">${s.count}</div>
+                    <div style="flex:1;">
+                        <div class="funnel-label">${s.label}</div>
+                        <div class="progress-bar"><div style="width:${pct}%;background:${s.color};"></div></div>
+                    </div>
+                    <div class="funnel-pct" style="color:${s.color}">${pct}%</div>
+                    ${i > 0 ? `<div style="font-size:10px;color:var(--danger);min-width:50px;text-align:right;">-${dropoff}%</div>` : '<div style="min-width:50px;"></div>'}
+                </div>`;
+        }).join('');
+    }
+
+    // --- 5. Interaction Depth ---
+    function renderDepthChart() {
+        const depthBuckets = { '1': 0, '2': 0, '3': 0, '4': 0, '5+': 0 };
+        sessions.forEach(s => {
+            const d = s.maxDepth || 0;
+            if (d <= 1) depthBuckets['1']++;
+            else if (d === 2) depthBuckets['2']++;
+            else if (d === 3) depthBuckets['3']++;
+            else if (d === 4) depthBuckets['4']++;
+            else depthBuckets['5+']++;
+        });
+
+        const ctx = document.getElementById('chart-depth').getContext('2d');
+        if (window._chartDepth) window._chartDepth.destroy();
+        window._chartDepth = new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: Object.keys(depthBuckets).map(k => k + ' pannelli'),
+                datasets: [{
+                    label: 'Sessioni',
+                    data: Object.values(depthBuckets),
+                    backgroundColor: ['#2563eb', '#4a9eff', '#4ecca3', '#e8a838', '#e94560'],
+                    borderRadius: 6,
+                    borderWidth: 0
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: { legend: { display: false } },
+                scales: {
+                    x: { grid: { display: false }, ticks: { color: '#8b90a0' } },
+                    y: { grid: { color: 'rgba(42,46,66,0.5)' }, ticks: { color: '#8b90a0' } }
+                }
+            }
+        });
+    }
+
+    // --- 6. Sentiment & Category Analysis ---
+    function renderSentimentCategory() {
+        const allItems = [
+            ...feedbackData.annotations.map(a => ({
+                text: a.text, sentiment: a.sentiment,
+                category: a.category || classifyCategory(a.text)
+            })),
+            ...feedbackData.featureRequests.map(f => ({
+                text: f.title + ' ' + (f.desc || ''), sentiment: f.sentiment,
+                category: f.category || classifyCategory(f.title + ' ' + (f.desc || ''))
+            }))
+        ];
+
+        // Chart: sentiment per category
+        const catSentiment = {};
+        ['prezzo', 'materiali', 'design', 'logistica'].forEach(cat => {
+            catSentiment[cat] = { positivo: 0, problema: 0, suggerimento: 0 };
+        });
+        allItems.forEach(item => {
+            const cat = item.category || 'design';
+            const sent = item.sentiment || 'suggerimento';
+            if (catSentiment[cat]) catSentiment[cat][sent]++;
+        });
+
+        const ctx = document.getElementById('chart-sentiment-cat').getContext('2d');
+        if (window._chartSentCat) window._chartSentCat.destroy();
+        window._chartSentCat = new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ['Prezzo', 'Materiali', 'Design', 'Logistica'],
+                datasets: [
+                    {
+                        label: 'Positivo',
+                        data: ['prezzo', 'materiali', 'design', 'logistica'].map(c => catSentiment[c].positivo),
+                        backgroundColor: 'rgba(76,175,80,0.7)',
+                        borderRadius: 4
+                    },
+                    {
+                        label: 'Problema',
+                        data: ['prezzo', 'materiali', 'design', 'logistica'].map(c => catSentiment[c].problema),
+                        backgroundColor: 'rgba(233,69,96,0.7)',
+                        borderRadius: 4
+                    },
+                    {
+                        label: 'Suggerimento',
+                        data: ['prezzo', 'materiali', 'design', 'logistica'].map(c => catSentiment[c].suggerimento),
+                        backgroundColor: 'rgba(245,158,11,0.7)',
+                        borderRadius: 4
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { labels: { color: '#8b90a0', font: { size: 11 } } }
+                },
+                scales: {
+                    x: { stacked: true, grid: { display: false }, ticks: { color: '#8b90a0' } },
+                    y: { stacked: true, grid: { color: 'rgba(42,46,66,0.5)' }, ticks: { color: '#8b90a0' } }
+                }
+            }
+        });
+
+        // Category breakdown table
+        const breakdown = document.getElementById('category-breakdown');
+        const cats = ['prezzo', 'materiali', 'design', 'logistica'];
+        const catLabels = { prezzo: 'Prezzo', materiali: 'Materiali', design: 'Design', logistica: 'Logistica' };
+        const catColors = { prezzo: '#a855f7', materiali: '#3b82f6', design: '#ec4899', logistica: '#eab308' };
+
+        breakdown.innerHTML = `
+            <table class="data-table">
+                <thead><tr>
+                    <th>Categoria</th><th>Totale</th><th>Positivo %</th><th>Problema %</th><th>Sentiment</th>
+                </tr></thead>
+                <tbody>
+                ${cats.map(cat => {
+                    const s = catSentiment[cat];
+                    const total = s.positivo + s.problema + s.suggerimento;
+                    const posPct = total > 0 ? ((s.positivo / total) * 100).toFixed(0) : 0;
+                    const negPct = total > 0 ? ((s.problema / total) * 100).toFixed(0) : 0;
+                    const sentimentIcon = parseInt(negPct) > 50 ? '&#9888;' : parseInt(posPct) > 50 ? '&#10003;' : '&#8776;';
+                    const sentimentColor = parseInt(negPct) > 50 ? 'var(--danger)' : parseInt(posPct) > 50 ? 'var(--accent)' : 'var(--warning)';
+                    return `<tr>
+                        <td><span class="tag tag-${cat}">${catLabels[cat]}</span></td>
+                        <td>${total}</td>
+                        <td style="color:#66bb6a;">${posPct}%</td>
+                        <td style="color:#e94560;">${negPct}%</td>
+                        <td style="color:${sentimentColor};font-size:16px;">${sentimentIcon}</td>
+                    </tr>`;
+                }).join('')}
+                </tbody>
+            </table>`;
+    }
+
+    // --- 7. Feature Request Ranking ---
+    function renderFeatureRanking() {
+        const container = document.getElementById('fr-ranking-container');
+        const frs = feedbackData.featureRequests.sort((a, b) => (b.score || 0) - (a.score || 0));
+
+        if (frs.length === 0) {
+            container.innerHTML = '<p style="color:var(--text-muted);font-size:12px;">Nessuna feature request registrata.</p>';
+            return;
+        }
+
+        const maxScore = Math.max(...frs.map(f => Math.abs(f.score || 0)), 1);
+
+        container.innerHTML = `
+            <table class="data-table">
+                <thead><tr>
+                    <th>Voti</th><th>Titolo</th><th>Sentiment</th><th>Categoria</th><th>Autore</th>
+                </tr></thead>
+                <tbody>
+                ${frs.slice(0, 20).map(fr => {
+                    const cat = fr.category || classifyCategory(fr.title + ' ' + (fr.desc || ''));
+                    const pct = ((Math.abs(fr.score || 0) / maxScore) * 100).toFixed(0);
+                    const barColor = (fr.score || 0) >= 0 ? '#4ecca3' : '#e94560';
+                    return `<tr>
+                        <td>
+                            <div class="vote-bar">
+                                <span class="vote-score" style="color:${barColor}">${fr.score || 0}</span>
+                                <div class="vote-bar-fill"><div style="width:${pct}%;background:${barColor};"></div></div>
+                            </div>
+                        </td>
+                        <td>
+                            <strong>${fr.title}</strong>
+                            ${fr.desc ? '<br><span style="font-size:10px;color:var(--text-secondary);">' + fr.desc.substring(0, 80) + '</span>' : ''}
+                        </td>
+                        <td><span class="tag tag-${fr.sentiment || 'suggerimento'}">${fr.sentiment || 'N/A'}</span></td>
+                        <td><span class="tag tag-${cat}">${catLabel(cat)}</span></td>
+                        <td style="font-size:11px;color:var(--text-muted);">${fr.author || '-'}</td>
+                    </tr>`;
+                }).join('')}
+                </tbody>
+            </table>`;
+    }
+
+    // --- 8. Revenue Projection ---
+    function renderRevenue() {
+        const container = document.getElementById('revenue-container');
+        let values = [];
+        sessions.forEach(s => {
+            if (s.configChanges && s.configChanges.length > 0) {
+                values.push(estimateConfigValue(s.configChanges));
+            }
+        });
+
+        if (values.length === 0) {
+            container.innerHTML = '<p style="color:var(--text-muted);font-size:12px;">Nessuna configurazione registrata.</p>';
+            return;
+        }
+
+        const avg = (values.reduce((a, b) => a + b, 0) / values.length).toFixed(0);
+        const max = Math.max(...values);
+        const min = Math.min(...values);
+        const total = values.reduce((a, b) => a + b, 0);
+
+        container.innerHTML = `
+            <div class="revenue-big">${avg} EUR</div>
+            <div class="revenue-sub">Valore medio configurazione (${values.length} sessioni)</div>
+            <div style="margin-top:16px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;">
+                <div>
+                    <div style="font-size:20px;font-weight:700;color:var(--accent);">${total} EUR</div>
+                    <div style="font-size:10px;color:var(--text-muted);text-transform:uppercase;">Totale stimato</div>
+                </div>
+                <div>
+                    <div style="font-size:20px;font-weight:700;color:var(--blue);">${min} EUR</div>
+                    <div style="font-size:10px;color:var(--text-muted);text-transform:uppercase;">Minimo</div>
+                </div>
+                <div>
+                    <div style="font-size:20px;font-weight:700;color:var(--warning);">${max} EUR</div>
+                    <div style="font-size:10px;color:var(--text-muted);text-transform:uppercase;">Massimo</div>
+                </div>
+            </div>`;
+    }
+
+    // --- 9. Heatmap Top Zones ---
+    function renderHeatmapZones() {
+        const container = document.getElementById('heatmap-zones-container');
+        const objCounts = {};
+        sessions.forEach(s => {
+            (s.clickPositions || []).forEach(p => {
+                const name = p.objectName || 'unknown';
+                objCounts[name] = (objCounts[name] || 0) + 1;
+            });
+        });
+
+        const sorted = Object.entries(objCounts).sort((a, b) => b[1] - a[1]).slice(0, 10);
+        if (sorted.length === 0) {
+            container.innerHTML = '<p style="color:var(--text-muted);font-size:12px;">Nessun dato di click registrato.</p>';
+            return;
+        }
+
+        const maxClicks = sorted[0][1];
+        container.innerHTML = `
+            <table class="data-table">
+                <thead><tr><th>Componente</th><th>Click</th><th>Distribuzione</th></tr></thead>
+                <tbody>
+                ${sorted.map(([name, count]) => {
+                    const pct = ((count / maxClicks) * 100).toFixed(0);
+                    const hue = 120 - (count / maxClicks) * 120; // green to red
+                    return `<tr>
+                        <td style="font-weight:500;">${name}</td>
+                        <td style="font-weight:700;color:hsl(${hue},70%,55%);">${count}</td>
+                        <td>
+                            <div class="progress-bar">
+                                <div style="width:${pct}%;background:hsl(${hue},70%,50%);"></div>
+                            </div>
+                        </td>
+                    </tr>`;
+                }).join('')}
+                </tbody>
+            </table>`;
+    }
+
+    // --- NLP helpers (mirror of editor) ---
+    const CATEGORY_KEYWORDS = {
+        prezzo: ['prezzo','costo','costoso','economico','budget','risparmio','sconto','euro','spesa','conveniente','caro','price','cost','cheap','expensive'],
+        materiali: ['materiale','plastica','metallo','legno','acciaio','alluminio','vetro','gomma','tessuto','pelle','finitura','verniciatura','material','plastic','metal','wood','steel','glass','finish'],
+        design: ['design','forma','stile','estetica','colore','dimensione','proporzione','moderno','classico','minimale','ergonomico','elegante','shape','style','aesthetic','color','size'],
+        logistica: ['spedizione','consegna','imballaggio','trasporto','magazzino','disponibilita','tempi','ritardo','montaggio','assemblaggio','shipping','delivery','packaging','assembly','stock']
+    };
+
+    function classifyCategory(text) {
+        const lower = (text || '').toLowerCase();
+        let scores = { prezzo: 0, materiali: 0, design: 0, logistica: 0 };
+        for (const [cat, words] of Object.entries(CATEGORY_KEYWORDS)) {
+            for (const w of words) { if (lower.includes(w)) scores[cat]++; }
+        }
+        const max = Math.max(...Object.values(scores));
+        if (max === 0) return 'design';
+        return Object.entries(scores).find(([, v]) => v === max)[0];
+    }
+
+    function catLabel(c) {
+        return { prezzo: 'Prezzo', materiali: 'Materiali', design: 'Design', logistica: 'Logistica' }[c] || c;
+    }
+
+    // --- Init: loadAllData is called by the auth gate when user === ADMIN_EMAIL ---
+</script>
+
+</body>
+</html>

@@ -1,0 +1,44 @@
+# ─── Dipendenze / build ───
+node_modules/
+pages_dist/
+.wrangler/
+.firebase/
+__pycache__/
+*.pyc
+
+# ─── Dati proprietari DECA (NON pubblicare) ───
+DATABASE1/
+public/db/
+training1.json
+FINE-TUNING DECAI.docx
+attiva DECAI.txt
+
+# ─── Segreti e credenziali (CRITICO: MAI committare) ───
+Cloudfare/
+.env
+.env.*
+!.env.example
+AuthGoogle.jpg
+*.swp.bas
+
+# ─── Log e output temporanei ───
+tools/*_log.txt
+tools/*.log
+*.log
+
+# ─── IDE / editor ───
+.vscode/
+.idea/
+*.swp
+~$*
+
+# ─── OS ───
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ─── Claude Code session artefacts (local) ───
+.claude/
+
+# ─── Backup del repo precedente ───
+.git.backup-*/

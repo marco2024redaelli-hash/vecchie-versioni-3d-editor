@@ -1,0 +1,3845 @@
+{
+  "CMP": {
+    "CALM": {
+      "AM": {},
+      "AS": {
+        "_files": [
+          "cmp-calm-as-p0007-x.glb"
+        ]
+      },
+      "BC": {},
+      "C": {
+        "_files": [
+          "cmp-calm-c-p0014-x.glb",
+          "cmp-calm-c-p0015-x.glb"
+        ]
+      },
+      "DB": {},
+      "DC": {},
+      "DEF": {},
+      "DPS": {},
+      "DS": {
+        "_files": [
+          "cmp-calm-ds-p0004-x.glb",
+          "cmp-calm-ds-p0005-x.glb",
+          "cmp-calm-ds-p0006-x.glb",
+          "cmp-calm-ds-p0007-x.glb"
+        ]
+      },
+      "FE": {
+        "_files": [
+          "cmp-calm-fe-p0018-x.glb",
+          "cmp-calm-fe-p0019-x.glb",
+          "cmp-calm-fe-p0022-x.glb"
+        ]
+      },
+      "FL": {},
+      "LC": {},
+      "PC": {},
+      "PUS": {},
+      "RIV": {
+        "_files": [
+          "cmp-calm-riv-p0016-x.glb",
+          "cmp-calm-riv-p0077-x.glb"
+        ]
+      },
+      "S": {
+        "M": {}
+      },
+      "SU": {},
+      "U": {
+        "_files": [
+          "cmp-calm-u-p0022-x.glb",
+          "cmp-calm-u-p0023-x.glb",
+          "cmp-calm-u-p0024-x.glb",
+          "cmp-calm-u-p0025-x.glb"
+        ]
+      },
+      "UL": {},
+      "US": {}
+    },
+    "CAVV": {
+      "AGV": {},
+      "BPT": {},
+      "GV": {},
+      "LA": {},
+      "SM": {}
+    },
+    "CBLF": {
+      "BU": {},
+      "CA": {},
+      "MO": {},
+      "NA": {},
+      "PS": {},
+      "RI": {},
+      "SP": {},
+      "SQ": {}
+    },
+    "CBR": {},
+    "CCCP": {
+      "CRP": {},
+      "DE": {},
+      "LU": {},
+      "NE": {},
+      "RA": {},
+      "RI": {},
+      "RS": {},
+      "SGR": {},
+      "SS": {},
+      "TU": {}
+    },
+    "CCI": {
+      "AI": {},
+      "RE": {},
+      "RF": {},
+      "RM": {}
+    },
+    "CCNL": {
+      "SS": {}
+    },
+    "CCO": {
+      "RE": {},
+      "RF": {},
+      "RM": {}
+    },
+    "CCOL": {},
+    "CCPP": {
+      "BIP": {}
+    },
+    "CCV": {
+      "STR": {}
+    },
+    "CEL": {
+      "CR": {}
+    },
+    "CMTR": {
+      "N": {}
+    },
+    "CNDS": {
+      "N": {}
+    },
+    "CNDS04": {
+      "CA": {}
+    },
+    "CNR": {
+      "N": {},
+      "STR": {
+        "0002": {}
+      }
+    },
+    "CSTR": {
+      "TQ": {}
+    },
+    "CTRC": {
+      "SC": {},
+      "STR": {}
+    }
+  },
+  "COMMESSE": {
+    "_files": [
+      "c24-092-10-04-2024.glb",
+      "c25-106.glb",
+      "c25-369.glb",
+      "c25-369_05-02-2026.glb"
+    ]
+  },
+  "PRD": {
+    "ALM01": {
+      "M": {
+        "0001": {
+          "_files": [
+            "prd-alm01-m-0001-ac001-x.glb"
+          ]
+        },
+        "0002": {
+          "_files": [
+            "prd-alm01-m-0002-ac001-x.glb"
+          ],
+          "Condivisibili": {
+            "_files": [
+              "prd-alm01-m-0002-a0001-x_21-11-25.glb"
+            ]
+          }
+        },
+        "0003": {
+          "Condivisibili": {}
+        }
+      }
+    },
+    "AVV-02": {
+      "0001": {
+        "_files": [
+          "prd-avv-02-0001-ac001.glb"
+        ]
+      }
+    },
+    "BLF01": {
+      "0001": {
+        "_files": [
+          "prd-blf01-0001-ac001-x.glb",
+          "prd-blf01-0001-sa001-x.glb"
+        ]
+      },
+      "0002": {
+        "_files": [
+          "prd-blf01-0002-ac001-x.glb",
+          "prd-blf01-0002-ac002-x.glb",
+          "prd-blf01-0002-sa001-x.glb"
+        ]
+      },
+      "0003": {
+        "_files": [
+          "prd-blf01-0003-ac001-x.glb",
+          "prd-blf01-0003-sa001-x.glb"
+        ]
+      }
+    },
+    "BVC": {
+      "BC": {
+        "BA": {},
+        "BL": {}
+      },
+      "CC": {
+        "CA": {}
+      },
+      "TIPO_0": {
+        "_files": [
+          "bvc-061-dx-a000.glb"
+        ]
+      },
+      "TIPO_1": {
+        "_files": [
+          "bvc-161e-18-dx-a000.glb"
+        ]
+      },
+      "TIPO_2": {
+        "_files": [
+          "bvc-261e-dx-a000.glb"
+        ]
+      },
+      "TIPO_3": {
+        "_files": [
+          "bvc-331-dx-a000.glb",
+          "bvc-361-dx-a000.glb",
+          "bvc-361-sx-a000.glb"
+        ]
+      },
+      "TIPO_4a": {
+        "_files": [
+          "bvc-431-dx-a000.glb",
+          "bvc-431-sx-a000.glb",
+          "bvc-462-dx-a000.glb",
+          "bvc-462-sx-a000.glb"
+        ]
+      },
+      "TIPO_5a": {
+        "_files": [
+          "bvc-531-dx-a000.glb",
+          "bvc-531-sx-a000.glb",
+          "bvc-532-dx-a000.glb"
+        ]
+      }
+    },
+    "BVL": {
+      "VL101": {
+        "_files": [
+          "bvl-vl101-xx-a000.glb"
+        ]
+      },
+      "VL201": {
+        "_files": [
+          "bvl-vl201-xx-a000.glb"
+        ]
+      },
+      "VL301": {
+        "_files": [
+          "bvl-vl301-xx-a000.glb"
+        ]
+      },
+      "VL401": {
+        "_files": [
+          "bvl-vl401-xx-a000.glb"
+        ]
+      },
+      "VL401 TR": {
+        "_files": [
+          "bvl-vl401tr-xx-a000-x.glb"
+        ]
+      },
+      "VL501": {
+        "_files": [
+          "bvl-vl501-xx-a000.glb"
+        ]
+      },
+      "VL601": {
+        "_files": [
+          "bvl-vl601-xx-a000.glb"
+        ]
+      }
+    },
+    "CCI": {
+      "DV Contenitori 2 vie": {
+        "Ø250": {
+          "SX": {}
+        }
+      },
+      "Ø200": {
+        "DX": {
+          "H80 E15 P25": {
+            "_files": [
+              "c-cc-dx-200-080-e015-p025-a001-x.glb",
+              "c-cc-dx-200-080-e015-p025-s001-x.glb"
+            ]
+          }
+        },
+        "SX": {
+          "H80 E15 P25": {
+            "_files": [
+              "c-cc-sx-200-80-e015-p025-s001-x.glb"
+            ]
+          }
+        }
+      },
+      "Ø250": {
+        "DX": {
+          "H100 E10 P35": {},
+          "H100 E20 P35": {},
+          "H120 E20 P35": {}
+        },
+        "SX": {
+          "H100 E10 P35": {},
+          "H100 E20 P35": {}
+        }
+      },
+      "Ø350": {
+        "DX": {
+          "H140 E10 P40": {},
+          "H140 E20 P40": {},
+          "H140 E20 P50": {},
+          "H140 E30 P50": {},
+          "H280 E15 P40": {}
+        },
+        "SX": {
+          "H140 E20 P40": {},
+          "H140 E20 P50": {},
+          "H140 E30 P50": {}
+        }
+      },
+      "Ø400": {
+        "DX": {
+          "H180 E30 P50": {}
+        }
+      },
+      "Ø450": {
+        "DX": {
+          "H180 E20 P50": {},
+          "H180 E20 P70": {},
+          "H180 E25 P70": {},
+          "H180 E30 P50": {},
+          "H180 E30 P70": {},
+          "H180 E40 P60": {},
+          "H180 E40 P70": {}
+        },
+        "SX": {
+          "H180 E25 P70- 2V": {},
+          "H180 E30 P70": {},
+          "H180 E40 P60": {},
+          "H180 E40 P70": {},
+          "H200 E40 P70": {}
+        }
+      },
+      "Ø500": {
+        "DX": {
+          "H200 E30 P70": {},
+          "H200 E50 P70": {},
+          "H200 E60 P80": {}
+        },
+        "SX": {
+          "H200 E25 P70": {},
+          "H200 E30 P70": {},
+          "H220 E50 P90": {},
+          "H270 E70 P80": {}
+        }
+      },
+      "Ø550": {
+        "DX": {
+          "H200 E30 P80": {},
+          "H200 E50 P80": {},
+          "H220 E30 P80": {}
+        },
+        "SX": {
+          "H200 E50 P80": {},
+          "H220 E50 P80": {}
+        }
+      },
+      "Ø600": {
+        "DX": {
+          "H250 E070 P90": {}
+        },
+        "SX": {
+          "Ø600-250-E040-P090-SX": {}
+        }
+      },
+      "Ø700": {
+        "DX": {
+          "H250 E040 P090": {},
+          "H250 E060 P110": {}
+        },
+        "SX": {
+          "H250 E040 P090": {},
+          "H250 E050 P100": {}
+        }
+      },
+      "TV Contenitori 3 vie": {
+        "Ø800": {
+          "SX": {}
+        }
+      }
+    },
+    "CCO": {
+      "Ø450-Ø750": {
+        "SX": {
+          "H250 E025 P090": {
+            "_files": [
+              "c-cco-sx-450-750-250-e025-p090-ac001-x.glb",
+              "c-cco-sx-450-750-250-e025-p090-s0001-x.glb"
+            ]
+          }
+        }
+      },
+      "Ø630-Ø800": {
+        "DX": {
+          "H200 E060 P100": {}
+        }
+      },
+      "Provvisori": {
+        "Ø300-Ø480": {
+          "SX": {
+            "H180 E020 P060": {}
+          }
+        },
+        "Ø300-Ø600": {
+          "DX": {
+            "H180 E010 P060": {}
+          }
+        }
+      }
+    },
+    "CCOP": {
+      "0001": {
+        "0001": {
+          "_files": [
+            "prd-ccop-0001-0001-ac001.glb",
+            "prd-ccop-0001-0001-sa001.glb"
+          ]
+        },
+        "0002": {
+          "_files": [
+            "prd-ccop-0001-0002-ac001.glb",
+            "prd-ccop-0001-0002-sa001.glb"
+          ]
+        }
+      },
+      "0002": {
+        "_files": [
+          "c1cop2s4525259001.glb"
+        ],
+        "0001": {
+          "_files": [
+            "prd-ccop-0002-0001-ac001.glb",
+            "prd-ccop-0002-0001-sa001.glb"
+          ]
+        }
+      },
+      "0003": {
+        "0001": {
+          "_files": [
+            "prd-ccop-0003-0001-ac001.glb",
+            "prd-ccop-0003-0001-sa001.glb"
+          ]
+        }
+      },
+      "0004": {
+        "_files": [
+          "prd-ccop-0004-ac001-x.glb",
+          "prd-ccop-0004-s0001-x.glb"
+        ]
+      },
+      "0005": {
+        "_files": [
+          "prd-ccop-0005-ac001-x.glb",
+          "prd-ccop-0005-s0001-x.glb"
+        ]
+      }
+    },
+    "CCP": {
+      "0001": {
+        "0001 - NON USARE VEDI SELEZ. 0025": {
+          "_files": [
+            "prd-ccp-0001-0001-ac001-a.glb",
+            "prd-ccp-0001-0001-sa001-a.glb"
+          ]
+        },
+        "0002 - NON USARE VEDI SELEZ. 0025": {
+          "_files": [
+            "prd-ccp-0001-0002-ac001-a.glb",
+            "prd-ccp-0001-0002-sa001-a.glb"
+          ]
+        },
+        "0003 - NON USARE VEDI SELEZ. 0025": {
+          "_files": [
+            "prd-ccp-0001-0003-ac001-a.glb",
+            "prd-ccp-0001-0003-sa001-a.glb"
+          ]
+        },
+        "0004": {
+          "_files": [
+            "prd-ccp-0001-0004-ac001-a.glb",
+            "prd-ccp-0001-0004-s0001.glb",
+            "prd-ccp-0001-0004-sa001-a.glb"
+          ]
+        },
+        "0005 - NON USARE VEDI SELEZ. 0025": {
+          "_files": [
+            "prd-ccp-0001-0005-ac001-a.glb",
+            "prd-ccp-0001-0005-sa001-a.glb"
+          ]
+        },
+        "0006 - NON USARE VEDI SELEZ. 0025": {
+          "_files": [
+            "prd-ccp-0001-0006-ac001-a.glb",
+            "prd-ccp-0001-0006-sa002-a.glb"
+          ]
+        },
+        "0007 - NON USARE VEDI SELEZ. 0025": {
+          "_files": [
+            "prd-ccp-0001-0007-ac001-a.glb",
+            "prd-ccp-0001-0007-sa001-a.glb"
+          ]
+        },
+        "0008": {
+          "_files": [
+            "prd-ccp-0001-0008-ac001-a.glb"
+          ]
+        },
+        "0009": {
+          "_files": [
+            "prd-ccp-0001-0009-ac001-a.glb"
+          ]
+        },
+        "0010 - NON USARE VEDI SELEZ. 0025": {
+          "_files": [
+            "prd-ccp-0001-0010-ac001-a.glb",
+            "prd-ccp-0001-0010-sa001-a.glb"
+          ]
+        },
+        "0012": {
+          "_files": [
+            "prd-ccp-0001-0012-ac001.glb",
+            "prd-ccp-0001-0012-sa001.glb",
+            "prd-ccp-0001-0012-sa002-x.glb",
+            "prd-ccp-0001-0012-sa003-x.glb",
+            "prd-ccp-0001-0012-sa004-x.glb",
+            "prd-ccp-0001-0012-sa005-x.glb"
+          ]
+        },
+        "0013": {
+          "_files": [
+            "prd-ccp-0001-0013-ac001.glb",
+            "prd-ccp-0001-0013-sa001-a.glb"
+          ]
+        },
+        "0014": {
+          "_files": [
+            "prd-ccp-0001-0014-ac001.glb",
+            "prd-ccp-0001-0014-sa001-a.glb"
+          ]
+        },
+        "0015 - NON USARE VEDI SELEZ. 0025": {
+          "_files": [
+            "prd-ccp-0001-0015-ac001-a.glb",
+            "prd-ccp-0001-0015-sa001-a.glb"
+          ]
+        },
+        "0016": {
+          "_files": [
+            "prd-ccp-0001-0016-ac001-a.glb",
+            "prd-ccp-0001-0016-sa0001-a.glb",
+            "prd-ccp-0001-0016-sa0002.glb"
+          ]
+        },
+        "0017 - NON USARE VEDI SELEZ. 0025": {
+          "_files": [
+            "prd-ccp-0001-0017-ac001-a.glb",
+            "prd-ccp-0001-0017-sa001-a.glb"
+          ]
+        },
+        "0018": {
+          "_files": [
+            "prd-ccp-0001-0018-ac001-a.glb",
+            "prd-ccp-0001-0018-sa001-a.glb"
+          ]
+        },
+        "0019": {
+          "_files": [
+            "prd-ccp-0001-0019-ac001-x.glb",
+            "prd-ccp-0001-0019-sa001-x.glb"
+          ]
+        },
+        "0020": {
+          "_files": [
+            "prd-ccp-0001-0020-ac001-x.glb",
+            "prd-ccp-0001-0020-sa001-x.glb",
+            "prd-ccp-0001-0020-sa002-a.glb"
+          ]
+        },
+        "0021": {
+          "_files": [
+            "prd-ccp-0001-0021-ac001-x.glb",
+            "prd-ccp-0001-0021-sa001.glb",
+            "prd-ccp-0001-0021-sa002.glb",
+            "prd-ccp-0001-0021-sa003.glb"
+          ]
+        },
+        "0022": {
+          "_files": [
+            "prd-ccp-0001-0022-ac001-x.glb",
+            "prd-ccp-0001-0022-sa001.glb",
+            "prd-ccp-0001-0022-sa002.glb",
+            "prd-ccp-0001-0022-sa003.glb"
+          ]
+        },
+        "0023": {
+          "_files": [
+            "prd-ccp-0001-0023-ac001-x.glb",
+            "prd-ccp-0001-0023-sa001-x.glb"
+          ]
+        },
+        "0024": {
+          "_files": [
+            "prd-ccp-0001-0024-ac001-x.glb",
+            "prd-ccp-0001-0024-sa001.glb"
+          ]
+        },
+        "0025": {
+          "_files": [
+            "prd-ccp-0001-0025-ac001-a.glb",
+            "prd-ccp-0001-0025-sa001-a.glb"
+          ]
+        },
+        "0026": {
+          "_files": [
+            "prd-ccp-0001-0026-ac001-a.glb",
+            "prd-ccp-0001-0026-sa001-a.glb"
+          ]
+        },
+        "0027": {
+          "_files": [
+            "prd-ccp-0001-0027-ac001-a.glb",
+            "prd-ccp-0001-0027-sa001-a.glb"
+          ]
+        },
+        "0028": {
+          "_files": [
+            "prd-ccp-0001-0028-ac001.glb",
+            "prd-ccp-0001-0028-c0001.glb",
+            "prd-ccp-0001-0028-sa001.glb"
+          ]
+        },
+        "0029": {
+          "_files": [
+            "prd-ccp-0001-0029-ac001-a.glb",
+            "prd-ccp-0001-0029-sa001-a.glb"
+          ]
+        },
+        "0030": {
+          "_files": [
+            "prd-ccp-0001-0030-ac001-a.glb",
+            "prd-ccp-0001-0030-sa001-a.glb"
+          ]
+        },
+        "0031": {
+          "_files": [
+            "prd-ccp-0001-0031-ac001-a.glb",
+            "prd-ccp-0001-0031-sa001-a.glb"
+          ]
+        },
+        "0032": {
+          "_files": [
+            "prd-ccp-0001-0032-ac001-a.glb",
+            "prd-ccp-0001-0032-sa001-a.glb"
+          ]
+        },
+        "0033": {
+          "_files": [
+            "prd-ccp-0001-0033-ac001-a.glb",
+            "prd-ccp-0001-0033-sa001-a.glb"
+          ]
+        },
+        "0034": {
+          "_files": [
+            "prd-ccp-0001-0034-ac001-a.glb",
+            "prd-ccp-0001-0034-sa001-a.glb"
+          ]
+        },
+        "0035": {
+          "_files": [
+            "prd-ccp-0001-0035-ac001-a.glb",
+            "prd-ccp-0001-0035-sa001-a.glb"
+          ]
+        },
+        "0036": {
+          "_files": [
+            "prd-ccp-0001-0036-ac001-x.glb",
+            "prd-ccp-0001-0036-sa001-x.glb"
+          ]
+        },
+        "0037": {
+          "_files": [
+            "prd-ccp-0001-0037-ac001-x.glb",
+            "prd-ccp-0001-0037-sa001-x.glb"
+          ]
+        },
+        "0038": {
+          "_files": [
+            "prd-ccp-0001-0038-ac001-x.glb",
+            "prd-ccp-0001-0038-sa001-x.glb"
+          ]
+        },
+        "0039": {
+          "_files": [
+            "prd-ccp-0001-0039-ac001-x.glb",
+            "prd-ccp-0001-0039-sa001-x.glb"
+          ]
+        },
+        "0040": {
+          "_files": [
+            "prd-ccp-0001-0040-ac001-x.glb",
+            "prd-ccp-0001-0040-sa001-x.glb",
+            "prd-ccp-0001-0040-sa002-x.glb",
+            "prd-ccp-0001-0040-sa003-x.glb"
+          ]
+        },
+        "0041": {
+          "_files": [
+            "prd-ccp-0001-0041-ac001-x.glb",
+            "prd-ccp-0001-0041-sa001-x.glb"
+          ]
+        }
+      },
+      "0002": {
+        "0001": {
+          "_files": [
+            "prd-ccp-0002-0001-ac001-a.glb",
+            "prd-ccp-0002-0001-sa001-a.glb"
+          ]
+        },
+        "0002": {
+          "_files": [
+            "prd-ccp-0002-0002-ac001-a.glb",
+            "prd-ccp-0002-0002-sa001-a.glb"
+          ]
+        },
+        "0003": {
+          "_files": [
+            "prd-ccp-0002-0003-ac001-a.glb",
+            "prd-ccp-0002-0003-sa001-a.glb"
+          ]
+        },
+        "0004": {
+          "_files": [
+            "prd-ccp-0002-0004-ac001-a.glb",
+            "prd-ccp-0002-0004-sa001-a.glb"
+          ]
+        },
+        "0005": {
+          "_files": [
+            "prd-ccp-0002-0005-ac001.glb",
+            "prd-ccp-0002-0005-sa001.glb",
+            "prd-ccp-0002-0005-sa002.glb"
+          ]
+        },
+        "0006": {
+          "_files": [
+            "prd-ccp-0002-0006-ac001-a.glb",
+            "prd-ccp-0002-0006-sa001-a.glb"
+          ]
+        },
+        "0007": {
+          "_files": [
+            "prd-ccp-0002-0007-ac001.glb",
+            "prd-ccp-0002-0007-sa001.glb"
+          ]
+        },
+        "0008": {
+          "_files": [
+            "prd-ccp-0002-0008-ac001.glb",
+            "prd-ccp-0002-0008-sa001.glb"
+          ]
+        },
+        "0009": {
+          "_files": [
+            "prd-ccp-0002-0009-ac001-.glb",
+            "prd-ccp-0002-0009-sa001.glb"
+          ]
+        },
+        "0010": {
+          "_files": [
+            "prd-ccp-0002-0010-ac001-a.glb",
+            "prd-ccp-0002-0010-sa001-a.glb"
+          ]
+        },
+        "0011": {
+          "_files": [
+            "prd-ccp-0002-0011-ac001.glb",
+            "prd-ccp-0002-0011-sa001-a.glb",
+            "prd-ccp-0002-0011-sa002-x.glb"
+          ]
+        },
+        "0012": {
+          "_files": [
+            "prd-ccp-0002-0012-ac001.glb",
+            "prd-ccp-0002-0012-sa001.glb"
+          ]
+        },
+        "0013": {
+          "_files": [
+            "prd-ccp-0002-0013-ac001-a.glb",
+            "prd-ccp-0002-0013-sa001-a.glb",
+            "prd-ccp-0002-0013-sa002-a.glb"
+          ]
+        },
+        "0014": {
+          "_files": [
+            "prd-ccp-0002-0014-ac001-a.glb",
+            "prd-ccp-0002-0014-sa001-a.glb"
+          ]
+        },
+        "0015": {
+          "_files": [
+            "prd-ccp-0002-0015-ac001-x.glb",
+            "prd-ccp-0002-0015-sa001-x.glb",
+            "prd-ccp-0002-0015-sa002-x.glb"
+          ]
+        },
+        "0016": {
+          "_files": [
+            "prd-ccp-0002-0016-ac001-x.glb",
+            "prd-ccp-0002-0016-sa001-x.glb"
+          ]
+        },
+        "0017": {
+          "_files": [
+            "prd-ccp-0002-0017-ac001-x.glb"
+          ]
+        },
+        "0018": {
+          "_files": [
+            "prd-ccp-0002-0018-ac001-x.glb",
+            "prd-ccp-0002-0018-sa001.glb"
+          ]
+        },
+        "0019": {
+          "_files": [
+            "prd-ccp-0002-0019-ac001-a.glb",
+            "prd-ccp-0002-0019-sa001-a.glb"
+          ]
+        },
+        "0020": {
+          "_files": [
+            "prd-ccp-0002-0020-ac001.glb",
+            "prd-ccp-0002-0020-sa001.glb"
+          ]
+        },
+        "0021": {
+          "_files": [
+            "prd-ccp-0002-0021-ac001.glb",
+            "prd-ccp-0002-0021-sa001.glb",
+            "prd-ccp-0002-0021-sa002.glb"
+          ]
+        },
+        "0022": {
+          "_files": [
+            "prd-ccp-0002-0022-sa001-x.glb"
+          ]
+        },
+        "0023": {
+          "_files": [
+            "prd-ccp-0002-0023-sa001.glb"
+          ]
+        },
+        "0024": {
+          "_files": [
+            "prd-ccp-0002-0024-ac0001-a.glb",
+            "prd-ccp-0002-0024-sa0001-a.glb",
+            "prd-ccp-0002-0024-sa0002-a.glb"
+          ]
+        },
+        "0025": {
+          "_files": [
+            "prd-ccp-0002-0025-ac0001-x.glb",
+            "prd-ccp-0002-0025-sa0001-x.glb"
+          ]
+        },
+        "0026": {
+          "_files": [
+            "prd-ccp-0002-0026-ac0001-x.glb",
+            "prd-ccp-0002-0026-sa0001-x.glb"
+          ]
+        },
+        "0027": {
+          "_files": [
+            "prd-ccp-0002-0027-ac001.glb",
+            "prd-ccp-0002-0027-sa001.glb"
+          ]
+        },
+        "0028": {
+          "_files": [
+            "prd-ccp-0002-0028-ac001.glb",
+            "prd-ccp-0002-0028-sa001.glb"
+          ]
+        },
+        "0029": {
+          "_files": [
+            "prd-ccp-0002-0029-ac001.glb",
+            "prd-ccp-0002-0029-sa001.glb",
+            "prd-ccp-0002-0029-sa002-x.glb"
+          ]
+        },
+        "0030": {
+          "_files": [
+            "prd-ccp-0002-0030-ac001-x.glb",
+            "prd-ccp-0002-0030-sa001-x.glb"
+          ]
+        },
+        "0031": {
+          "_files": [
+            "prd-ccp-0002-0031-ac001-x.glb",
+            "prd-ccp-0002-0031-sa001-x.glb"
+          ]
+        }
+      },
+      "0003": {
+        "0001": {
+          "_files": [
+            "prd-ccp-0003-0001-sa001-x.glb"
+          ]
+        }
+      },
+      "0004": {
+        "0001": {
+          "_files": [
+            "prd-ccp-0004-0001-ac001-a.glb",
+            "prd-ccp-0004-0001-sa001-a.glb",
+            "prd-ccp-0004-0001-sa002.glb"
+          ]
+        },
+        "0002": {
+          "_files": [
+            "prd-ccp-0004-0002-ac001-a.glb",
+            "prd-ccp-0004-0002-sa001-a.glb"
+          ]
+        },
+        "0003": {
+          "_files": [
+            "prd-ccp-0004-0003-ac001-a.glb",
+            "prd-ccp-0004-0003-sa001-a.glb"
+          ]
+        },
+        "0004": {
+          "_files": [
+            "prd-ccp-0004-0004-ac001-a.glb",
+            "prd-ccp-0004-0004-sa001-a.glb"
+          ]
+        },
+        "0005": {
+          "_files": [
+            "prd-ccp-0004-0005-ac001.glb",
+            "prd-ccp-0004-0005-sa001.glb",
+            "prd-ccp-0004-0005-sa002.glb"
+          ]
+        },
+        "0006": {
+          "_files": [
+            "prd-ccp-0004-0006-ac001-a.glb",
+            "prd-ccp-0004-0006-sa001-a.glb"
+          ]
+        },
+        "0007": {
+          "_files": [
+            "prd-ccp-0004-0007-ac001-a.glb",
+            "prd-ccp-0004-0007-sa001-a.glb"
+          ]
+        },
+        "0008": {
+          "_files": [
+            "prd-ccp-0004-0008-ac001.glb",
+            "prd-ccp-0004-0008-sa001.glb"
+          ]
+        },
+        "0009": {
+          "_files": [
+            "prd-ccp-0004-0009-ac001-x.glb",
+            "prd-ccp-0004-0009-sa001-x.glb"
+          ]
+        },
+        "0010": {
+          "_files": [
+            "prd-ccp-0004-0010-ac001-a.glb",
+            "prd-ccp-0004-0010-sa001-a.glb",
+            "prd-ccp-0004-0010-sa002-x.glb"
+          ]
+        }
+      },
+      "0005": {
+        "0001": {
+          "_files": [
+            "prd-ccp-0005-0001-ac001.glb",
+            "prd-ccp-0005-0001-sa001.glb"
+          ]
+        }
+      },
+      "0006": {
+        "0001": {
+          "_files": [
+            "prd-ccp-0006-0001-ac001.glb",
+            "prd-ccp-0006-0001-sa001.glb",
+            "prd-ccp-0006-0001-sa002.glb"
+          ]
+        }
+      },
+      "0007": {
+        "0001": {
+          "_files": [
+            "prd-ccp-0007-0001-ac001.glb",
+            "prd-ccp-0007-0001-ac002.glb",
+            "prd-ccp-0007-0001-sa001.glb",
+            "prd-ccp-0007-0001-sa002.glb"
+          ]
+        },
+        "0002": {
+          "_files": [
+            "prd-ccp-0007-0002-ac001.glb",
+            "prd-ccp-0007-0002-sa001.glb"
+          ]
+        },
+        "0003": {
+          "_files": [
+            "prd-ccp-0007-0003-ac001.glb",
+            "prd-ccp-0007-0003-sa001.glb"
+          ]
+        },
+        "0004": {
+          "_files": [
+            "prd-ccp-0007-0004-ac001.glb",
+            "prd-ccp-0007-0004-sa001-x.glb"
+          ]
+        },
+        "0005": {
+          "_files": [
+            "prd-ccp-0007-0005-ac001.glb",
+            "prd-ccp-0007-0005-sa001.glb"
+          ]
+        },
+        "0006": {
+          "_files": [
+            "prd-ccp-0007-0006-ac001-x.glb",
+            "prd-ccp-0007-0006-sa001-x.glb"
+          ]
+        }
+      },
+      "0008": {
+        "0001": {
+          "_files": [
+            "prd-ccp-0008-0001-ac001.glb",
+            "prd-ccp-0008-0001-sa001.glb"
+          ]
+        },
+        "0002": {
+          "_files": [
+            "prd-ccp-0008-0002-ac001-x.glb",
+            "prd-ccp-0008-0002-sa001-x.glb"
+          ]
+        }
+      },
+      "0009": {
+        "0001": {
+          "_files": [
+            "prd-ccp-0009-0001-ac001.glb",
+            "prd-ccp-0009-0001-sa001.glb",
+            "prd-ccp-0009-0001-sa002.glb"
+          ]
+        }
+      },
+      "0010": {
+        "0001": {
+          "_files": [
+            "prd-ccp-0010-0001-ac001.glb",
+            "prd-ccp-0010-0001-sa001.glb",
+            "prd-ccp-0010-0001-sa002.glb"
+          ]
+        },
+        "0002": {
+          "_files": [
+            "prd-ccp-0010-0002-ac001.glb",
+            "prd-ccp-0010-0002-sa001.glb",
+            "prd-ccp-0010-0002-sa002.glb"
+          ]
+        },
+        "0003": {
+          "_files": [
+            "prd-ccp-0010-0003-ac0001-a.glb",
+            "prd-ccp-0010-0003-sa0001-a.glb",
+            "prd-ccp-0010-0003-sa0002.glb",
+            "prd-ccp-0010-0003-sa0003.glb"
+          ]
+        },
+        "0004": {
+          "_files": [
+            "prd-ccp-0010-0004-ac001.glb",
+            "prd-ccp-0010-0004-sa001.glb"
+          ]
+        }
+      },
+      "0011": {
+        "0001": {
+          "_files": [
+            "prd-ccp-0011-0001-ac001.glb",
+            "prd-ccp-0011-0001-sa001.glb",
+            "prd-ccp-0011-0001-sa002.glb",
+            "prd-ccp-0011-0001-sa003.glb",
+            "prd-ccp-0011-0001-sa004.glb",
+            "prd-ccp-0011-0001-sa005.glb",
+            "prd-ccp-0011-0001-sa006.glb",
+            "prd-ccp-0011-0001-sa007.glb"
+          ]
+        }
+      },
+      "0012": {
+        "0001": {
+          "_files": [
+            "prd-ccp-0012-0001-ac001.glb"
+          ]
+        },
+        "0002": {
+          "_files": [
+            "prd-ccp-0012-0002-ac001.glb",
+            "prd-ccp-0012-0002-s0001-x.glb",
+            "prd-ccp-0012-0002-s0002-x.glb",
+            "prd-ccp-0012-0002-sa001.glb",
+            "prd-ccp-0012-0002-sa002.glb",
+            "prd-ccp-0012-0002-sa003.glb",
+            "prd-ccp-0012-0002-sa004.glb"
+          ]
+        },
+        "0003": {
+          "_files": [
+            "prd-ccp-0012-0003-ac001-x.glb",
+            "prd-ccp-0012-0003-s0001-x.glb",
+            "prd-ccp-0012-0003-s0002-x.glb",
+            "prd-ccp-0012-0003-sa001-x.glb",
+            "prd-ccp-0012-0003-sa002.glb",
+            "prd-ccp-0012-0003-sa003.glb",
+            "prd-ccp-0012-0003-sa004.glb"
+          ]
+        }
+      },
+      "0013": {
+        "0001": {
+          "_files": [
+            "prd-ccp-0013-0001-ac001.glb",
+            "prd-ccp-0013-0001-sa001.glb"
+          ]
+        },
+        "0002": {
+          "_files": [
+            "prd-ccp-0013-0002-ac001.glb",
+            "prd-ccp-0013-0002-sa001.glb"
+          ]
+        },
+        "0003": {
+          "_files": [
+            "prd-ccp-0013-0003-ac001.glb",
+            "prd-ccp-0013-0003-sa001.glb"
+          ]
+        }
+      }
+    },
+    "CDZ01": {
+      "_files": [
+        "cdz-027-af001-m5_solo_per_ias.glb",
+        "cdz-027-af001-m5_sx_solo_per_ias.glb"
+      ],
+      "0001": {
+        "_files": [
+          "prd-cdz01-0001-p0001-x.glb",
+          "prd-cdz01-0001-p0002-x.glb",
+          "prd-cdz01-0001-p0003-x.glb",
+          "prd-cdz01-0001-p0004-x.glb",
+          "prd-cdz01-0001-p0005-x.glb",
+          "prd-cdz01-0001-p0006-x.glb",
+          "prd-cdz01-0001-p0007-x.glb",
+          "prd-cdz01-0001-p0008-x.glb",
+          "prd-cdz01-0001-p0009-x.glb",
+          "prd-cdz01-0001-p0010-x.glb",
+          "prd-cdz01-0001-p0011-x.glb",
+          "prd-cdz01-0001-p0012-x.glb",
+          "prd-cdz01-0001-p0013-x.glb",
+          "prd-cdz01-0001-p0014-x.glb",
+          "prd-cdz01-0001-p0015-x.glb",
+          "prd-cdz01-0001-p0016-x.glb",
+          "prd-cdz01-0001-p0017-x.glb"
+        ]
+      }
+    },
+    "CGP": {
+      "0001": {
+        "0001": {
+          "_files": [
+            "prd-cgp-0001-0001-ac001-x.glb",
+            "prd-cgp-0001-0001-sa001-x.glb"
+          ]
+        }
+      }
+    },
+    "CNL": {
+      "0001": {
+        "0001": {
+          "_files": [
+            "prd-cnl-0001-0001-ac001.glb",
+            "prd-cnl-0001-0001-sa001.glb"
+          ]
+        },
+        "0002": {
+          "_files": [
+            "prd-cnl-0001-0002-ac001.glb",
+            "prd-cnl-0001-0002-sa001.glb"
+          ]
+        },
+        "0003": {
+          "_files": [
+            "prd-cnl-0001-0003-ac001.glb",
+            "prd-cnl-0001-0003-sa001.glb"
+          ]
+        },
+        "0004": {
+          "_files": [
+            "prd-cnl-0001-0004-ac001.glb",
+            "prd-cnl-0001-0004-s0001.glb",
+            "prd-cnl-0001-0004-s0002.glb",
+            "prd-cnl-0001-0004-sa001.glb"
+          ]
+        },
+        "0005": {
+          "_files": [
+            "prd-cnl-0001-0005-ac001.glb",
+            "prd-cnl-0001-0005-ac002.glb"
+          ]
+        },
+        "0006": {
+          "_files": [
+            "prd-cnl-0001-0006-ac001.glb",
+            "prd-cnl-0001-0006-s0001.glb",
+            "prd-cnl-0001-0006-s0002.glb",
+            "prd-cnl-0001-0006-sa001.glb"
+          ]
+        },
+        "0007": {
+          "_files": [
+            "prd-cnl-0001-0007-ac001.glb",
+            "prd-cnl-0001-0007-sa001.glb"
+          ]
+        },
+        "0008": {
+          "_files": [
+            "prd-cnl-0001-0008-ac001.glb",
+            "prd-cnl-0001-0008-sa001.glb"
+          ]
+        },
+        "0009": {
+          "_files": [
+            "prd-cnl-0001-0009-ac001.glb",
+            "prd-cnl-0001-0009-sa001.glb"
+          ]
+        },
+        "0010": {
+          "_files": [
+            "prd-cnl-0001-0010-ac000-x.glb",
+            "prd-cnl-0001-0010-sa003-x.glb"
+          ]
+        },
+        "0011": {
+          "_files": [
+            "prd-cnl-0001-0001-ac011.glb",
+            "prd-cnl-0001-0011-sa001.glb"
+          ]
+        },
+        "0012": {
+          "_files": [
+            "prd-cnl-0001-0012-ac001.glb",
+            "prd-cnl-0001-0012-sa001.glb"
+          ]
+        },
+        "0013": {
+          "_files": [
+            "prd-cnl-0001-0013-ac001.glb"
+          ]
+        },
+        "0014": {
+          "_files": [
+            "prd-cnl-0001-0014-ac001.glb"
+          ]
+        },
+        "0015": {
+          "_files": [
+            "prd-cnl-0001-0015-ac001.glb"
+          ]
+        },
+        "0016": {
+          "_files": [
+            "prd-cnl-0001-0016-ac001.glb"
+          ]
+        },
+        "0017": {
+          "_files": [
+            "prd-cnl-0001-0017-ac001.glb"
+          ]
+        },
+        "0018": {
+          "_files": [
+            "prd-cnl-0001-0018-ac001.glb"
+          ]
+        },
+        "0019": {
+          "_files": [
+            "prd-cnl-0001-0019-ac001.glb"
+          ]
+        },
+        "0020": {
+          "_files": [
+            "prd-cnl-0001-0020-ac001.glb"
+          ]
+        },
+        "0021": {
+          "_files": [
+            "prd-cnl-0001-0021-ac001.glb",
+            "prd-cnl-0001-0021-sa001.glb",
+            "prd-cnl-0001-0021-sa002.glb",
+            "prd-cnl-0001-0021-sa003.glb",
+            "prd-cnl-0001-0021-sa004.glb"
+          ]
+        },
+        "0022": {
+          "_files": [
+            "prd-cnl-0001-0022-ac001.glb"
+          ]
+        },
+        "0023": {
+          "_files": [
+            "prd-cnl-0001-0023-ac001.glb"
+          ]
+        },
+        "0024": {
+          "_files": [
+            "prd-cnl-0001-0024-ac001.glb",
+            "prd-cnl-0001-0024-sa001.glb"
+          ]
+        },
+        "0025": {
+          "_files": [
+            "prd-cnl-0001-0025-ac001.glb",
+            "prd-cnl-0001-0025-sa001.glb"
+          ]
+        },
+        "0026": {
+          "_files": [
+            "prd-cnl-0001-0026-ac001.glb",
+            "prd-cnl-0001-0026-sa001.glb"
+          ]
+        },
+        "0027": {
+          "_files": [
+            "prd-cnl-0001-0027-ac001.glb"
+          ]
+        },
+        "0028": {
+          "_files": [
+            "prd-cnl-0001-0028-ac001.glb",
+            "prd-cnl-0001-0028-sa001.glb"
+          ]
+        },
+        "0029": {
+          "_files": [
+            "prd-cnl-0001-0029-ac001.glb"
+          ]
+        },
+        "0030": {
+          "_files": [
+            "prd-cnl-0001-0030-ac001.glb"
+          ]
+        },
+        "0031": {
+          "_files": [
+            "prd-cnl-0001-0031-ac001.glb"
+          ]
+        },
+        "0032": {
+          "_files": [
+            "prd-cnl-0001-0032-ac001.glb"
+          ]
+        },
+        "0033": {
+          "_files": [
+            "prd-cnl-0001-0033-ac001.glb"
+          ]
+        }
+      },
+      "0002": {
+        "0001": {
+          "_files": [
+            "prd-cnl-0002-0001-ac001.glb",
+            "prd-cnl-0002-0001-s0001.glb",
+            "prd-cnl-0002-0001-s0002.glb",
+            "prd-cnl-0002-0001-sa001.glb"
+          ]
+        },
+        "0002": {
+          "_files": [
+            "prd-cnl-0002-0002-ac001.glb",
+            "prd-cnl-0002-0002-s0001.glb",
+            "prd-cnl-0002-0002-sa001.glb"
+          ]
+        },
+        "0003": {
+          "_files": [
+            "prd-cnl-0002-0003-ac001.glb",
+            "prd-cnl-0002-0003-s0001.glb",
+            "prd-cnl-0002-0003-s0002.glb",
+            "prd-cnl-0002-0003-sa001.glb"
+          ]
+        },
+        "0004": {
+          "_files": [
+            "prd-cnl-0002-0004-ac001.glb",
+            "prd-cnl-0002-0004-sa001.glb"
+          ]
+        },
+        "0005": {
+          "_files": [
+            "prd-cnl-0002-0005-ac001.glb",
+            "prd-cnl-0002-0005-sa001.glb",
+            "prd-cnl-0002-0005-sa002.glb"
+          ]
+        },
+        "0006": {
+          "_files": [
+            "prd-cnl-0002-0006-ac001.glb",
+            "prd-cnl-0002-0006-sa001.glb"
+          ]
+        },
+        "0007": {
+          "_files": [
+            "prd-cnl-0002-0007-ac001.glb",
+            "prd-cnl-0002-0007-sa001.glb",
+            "prd-cnl-0002-0007-sa002.glb"
+          ]
+        },
+        "0008": {
+          "_files": [
+            "prd-cnl-0002-0008-ac001.glb",
+            "prd-cnl-0002-0008-sa001.glb"
+          ]
+        },
+        "0009": {
+          "_files": [
+            "prd-cnl-0002-0009-ac001.glb",
+            "prd-cnl-0002-0009-sa001.glb"
+          ]
+        },
+        "0010": {
+          "_files": [
+            "prd-cnl-0002-0010-ac001.glb",
+            "prd-cnl-0002-0010-sa001.glb"
+          ]
+        },
+        "0011": {
+          "_files": [
+            "prd-cnl-0002-0011-ac001-x.glb",
+            "prd-cnl-0002-0011-sa001-x.glb"
+          ]
+        },
+        "0012": {
+          "_files": [
+            "prd-cnl-0002-0012-ac001.glb",
+            "prd-cnl-0002-0012-sa001.glb"
+          ]
+        },
+        "0013": {
+          "_files": [
+            "prd-cnl-0002-0013-ac001.glb",
+            "prd-cnl-0002-0013-sa001.glb",
+            "prd-cnl-0002-0013-sa002.glb"
+          ]
+        },
+        "0014": {
+          "_files": [
+            "prd-cnl-0002-0014-ac001.glb"
+          ]
+        },
+        "0015": {
+          "_files": [
+            "prd-cnl-0002-0015-ac001.glb"
+          ]
+        },
+        "0016": {
+          "_files": [
+            "prd-cnl-0002-0016-ac001.glb"
+          ]
+        },
+        "0017": {
+          "_files": [
+            "prd-cnl-0002-0017-ac001.glb"
+          ]
+        },
+        "0018": {
+          "_files": [
+            "prd-cnl-0002-0018-ac001.glb"
+          ]
+        },
+        "0019": {
+          "_files": [
+            "prd-cnl-0002-0019-ac001.glb"
+          ]
+        },
+        "0020": {
+          "_files": [
+            "prd-cnl-0002-0020-ac001.glb",
+            "prd-cnl-0002-0020-s0001.glb",
+            "prd-cnl-0002-0020-s0002.glb",
+            "prd-cnl-0002-0020-s0003.glb",
+            "prd-cnl-0002-0020-sa001.glb",
+            "prd-cnl-0002-0020-sa002.glb"
+          ]
+        },
+        "0021": {
+          "_files": [
+            "prd-cnl-0002-0021-ac001.glb"
+          ]
+        },
+        "0022": {
+          "_files": [
+            "prd-cnl-0002-0022-ac001.glb"
+          ]
+        },
+        "0023": {
+          "_files": [
+            "prd-cnl-0002-0023-ac001.glb"
+          ]
+        },
+        "0024": {
+          "_files": [
+            "prd-cnl-0002-0024-ac001.glb",
+            "prd-cnl-0002-0024-c0001.glb",
+            "prd-cnl-0002-0024-c0002.glb",
+            "prd-cnl-0002-0024-pl002-x.glb",
+            "prd-cnl-0002-0024-sa001.glb",
+            "prd-cnl-0002-0024-sa002.glb"
+          ]
+        },
+        "0025": {
+          "_files": [
+            "prd-cnl-0002-025-ac001.glb"
+          ]
+        },
+        "0026": {
+          "_files": [
+            "prd-cnl-0002-0026-ac001.glb"
+          ]
+        },
+        "0027": {
+          "_files": [
+            "prd-cnl-0002-0027-ac001.glb"
+          ]
+        },
+        "0028": {
+          "_files": [
+            "prd-cnl-0002-0028-ac001.glb",
+            "prd-cnl-0002-0028-sa001.glb"
+          ]
+        },
+        "0029": {
+          "_files": [
+            "prd-cnl-0002-0029-ac001.glb",
+            "prd-cnl-0002-0029-c0001.glb",
+            "prd-cnl-0002-0029-c0002.glb",
+            "prd-cnl-0002-0029-s0001.glb",
+            "prd-cnl-0002-0029-s0002.glb",
+            "prd-cnl-0002-0029-s0003.glb",
+            "prd-cnl-0002-0029-sa001.glb",
+            "prd-cnl-0002-0029-sa002.glb",
+            "prd-cnl-0002-0029-sa003.glb",
+            "prd-cnl-0002-0029-v0001-6011.glb",
+            "prd-cnl-0002-0029-v0002-6011.glb",
+            "prd-cnl-0002-0029-v0003-6011.glb"
+          ]
+        },
+        "0030": {
+          "_files": [
+            "prd-cnl-0002-0030-ac001.glb",
+            "prd-cnl-0002-0030-sa001.glb"
+          ]
+        },
+        "0031": {
+          "_files": [
+            "prd-cnl-0002-0031-ac000.glb",
+            "prd-cnl-0002-0031-ac001.glb",
+            "prd-cnl-0002-0031-s0001.glb",
+            "prd-cnl-0002-0031-s0002.glb",
+            "prd-cnl-0002-0031-s0003.glb",
+            "prd-cnl-0002-0031-sa001.glb"
+          ]
+        },
+        "0032": {
+          "_files": [
+            "prd-cnl-0002-0032-ac001.glb",
+            "prd-cnl-0002-0032-s0001-x.glb",
+            "prd-cnl-0002-0032-sa001.glb",
+            "prd-cnl-0002-0032-sa002.glb",
+            "prd-cnl-0002-0032-sa003.glb",
+            "prd-cnl-0002-0032-v0001-9006.glb"
+          ]
+        },
+        "0033": {
+          "_files": [
+            "prd-cnl-0002-0033-ac001.glb"
+          ]
+        },
+        "0034": {
+          "_files": [
+            "prd-cnl-0002-0034-ac001.glb"
+          ]
+        },
+        "0035": {
+          "_files": [
+            "prd-cnl-0002-0035-ac001.glb"
+          ]
+        },
+        "0036": {
+          "_files": [
+            "prd-cnl-0002-0036-ac001.glb",
+            "prd-cnl-0002-0036-s0001-x.glb",
+            "prd-cnl-0002-0036-s0002-x.glb",
+            "prd-cnl-0002-0036-v0001-x.glb",
+            "prd-cnl-0002-0036-v0002-x.glb"
+          ]
+        },
+        "0037": {
+          "_files": [
+            "prd-cnl-0002-0037-ac001.glb",
+            "prd-cnl-0002-0037-sa001.glb"
+          ]
+        }
+      },
+      "0003": {
+        "0001": {
+          "_files": [
+            "prd-cnl-0003-0001-ac001.glb",
+            "prd-cnl-0003-0001-sa001.glb"
+          ]
+        },
+        "0002": {
+          "_files": [
+            "prd-cnl-0003-0002-ac001.glb",
+            "prd-cnl-0003-0002.glb"
+          ]
+        },
+        "0003": {
+          "_files": [
+            "prd-cnl-0003-0003-ac001.glb"
+          ]
+        },
+        "0004": {
+          "_files": [
+            "prd-cnl-0003-0004-ac001.glb"
+          ]
+        },
+        "0005": {
+          "_files": [
+            "prd-cnl-0003-0005-ac001.glb"
+          ]
+        }
+      },
+      "0004": {
+        "0001": {
+          "_files": [
+            "prd-cnl-0004-0001-ac001.glb",
+            "prd-cnl-0004-0001-sa002.glb"
+          ]
+        },
+        "0002": {
+          "_files": [
+            "prd-cnl-0004-0002-ac001.glb"
+          ]
+        }
+      },
+      "0005": {
+        "_files": [
+          "prd-cnl-0005-ac001.glb",
+          "prd-cnl-0005-sa001.glb",
+          "prd-cnl-0005-sa002.glb"
+        ]
+      },
+      "0006": {
+        "0001": {
+          "_files": [
+            "prd-cnl-0006-0001-ac001.glb"
+          ]
+        },
+        "0002": {
+          "_files": [
+            "prd-cnl-0006-0002-ac001.glb"
+          ]
+        }
+      },
+      "0007": {
+        "0001": {
+          "_files": [
+            "prd-cnl-0007-0001-ac001.glb"
+          ]
+        },
+        "0002": {
+          "_files": [
+            "prd-cnl-0007-0002-ac001.glb"
+          ]
+        }
+      }
+    },
+    "COL": {
+      "CVE": {
+        "_files": [
+          "prd-col-cve-ac001-x.glb"
+        ],
+        "401 TR": {
+          "_files": [
+            "prd-col-cve-401tr-ac001-x.glb",
+            "prd-col-cve-401tr-ac002-x.glb"
+          ]
+        }
+      },
+      "VL": {
+        "201": {
+          "_files": [
+            "prd-col-vl-201-ac003-x.glb",
+            "prd-col-vl-201-ac004-x.glb",
+            "prd-col-vl-201-ac005-x.glb",
+            "prd-col-vl-201-ac006-x.glb",
+            "prd-col-vl-201-ac007-x.glb",
+            "prd-col-vl-201-ac008-x.glb",
+            "prd-col-vl-201-ac009-x.glb",
+            "prd-col-vl-201-ac010-x.glb",
+            "prd-col-vl-201-ac011-x.glb",
+            "prd-col-vl-201-ac012-x.glb",
+            "prd-col-vl-201-ac013-x.glb",
+            "prd-col-vl-201-ac014-x.glb",
+            "prd-col-vl-201-ac015-x.glb",
+            "prd-col-vl-201-ac016-x.glb",
+            "prd-col-vl-201-ac017-x.glb",
+            "prd-col-vl-201-ac018-x.glb",
+            "prd-col-vl-201-ac019-x.glb",
+            "prd-col-vl-201-ac020-x.glb",
+            "prd-col-vl-201-ac021-x.glb",
+            "prd-col-vl-201-ac022-x.glb",
+            "prd-col-vl-201-ac023-x.glb",
+            "prd-col-vl-201-ac024-x.glb",
+            "prd-col-vl-201-ac025-x.glb",
+            "prd-col-vl-201-ac026-x.glb",
+            "prd-col-vl-201-ac027-x.glb",
+            "prd-col-vl-201-ac028-x.glb",
+            "prd-col-vl-201-ac029-x.glb",
+            "prd-col-vl-201-ac030-x.glb",
+            "prd-col-vl-201-ac031-x.glb",
+            "prd-col-vl-201-ac032-x.glb"
+          ],
+          "colonne vecchie": {
+            "_files": [
+              "prd-col-vl-201-ac001-x.glb",
+              "prd-col-vl-201-ac002-x.glb"
+            ]
+          }
+        },
+        "301": {
+          "_files": [
+            "prd-col-vl-301-ac001-x.glb",
+            "prd-col-vl-301-ac002-x.glb",
+            "prd-col-vl-301-ac003-x.glb",
+            "prd-col-vl-301-ac004-x.glb",
+            "prd-col-vl-301-ac005-x.glb",
+            "prd-col-vl-301-ac006-x.glb",
+            "prd-col-vl-301-ac007-x.glb",
+            "prd-col-vl-301-ac008-x.glb",
+            "prd-col-vl-301-ac009-x.glb",
+            "prd-col-vl-301-ac010-x.glb",
+            "prd-col-vl-301-ac011-x.glb",
+            "prd-col-vl-301-ac012-x.glb",
+            "prd-col-vl-301-ac013-x.glb",
+            "prd-col-vl-301-ac014-x.glb",
+            "prd-col-vl-301-ac015-x.glb",
+            "prd-col-vl-301-ac016-x.glb",
+            "prd-col-vl-301-ac017-x.glb",
+            "prd-col-vl-301-ac018-x.glb",
+            "prd-col-vl-301-ac019-x.glb",
+            "prd-col-vl-301-ac020-x.glb",
+            "prd-col-vl-301-ac021-x.glb",
+            "prd-col-vl-301-ac022-x.glb",
+            "prd-col-vl-301-ac023-x.glb",
+            "prd-col-vl-301-ac024-x.glb",
+            "prd-col-vl-301-ac025-x.glb",
+            "prd-col-vl-301-ac026-x.glb",
+            "prd-col-vl-301-ac027-x.glb",
+            "prd-col-vl-301-ac028-x.glb",
+            "prd-col-vl-301-ac029-x.glb",
+            "prd-col-vl-301-ac030-x.glb",
+            "prd-col-vl-301-ac031-x.glb",
+            "prd-col-vl-301-ac032-x.glb",
+            "prd-col-vl-301-ac033-x.glb",
+            "prd-col-vl-301-ac034-x.glb",
+            "prd-col-vl-301-ac035-x.glb",
+            "prd-col-vl-301-ac036-x.glb",
+            "prd-col-vl-301-pv001-x.glb"
+          ],
+          "colonne vecchie": {}
+        },
+        "401": {
+          "_files": [
+            "prd-col-vl-401-ac001-x.glb",
+            "prd-col-vl-401-ac002-x.glb",
+            "prd-col-vl-401-ac003-x.glb",
+            "prd-col-vl-401-ac004-x.glb",
+            "prd-col-vl-401-ac005-x.glb",
+            "prd-col-vl-401-ac006-x.glb",
+            "prd-col-vl-401-ac007-x.glb",
+            "prd-col-vl-401-ac008-x.glb",
+            "prd-col-vl-401-ac009-x.glb",
+            "prd-col-vl-401-ac010-x.glb",
+            "prd-col-vl-401-ac011-x.glb",
+            "prd-col-vl-401-ac012-x.glb",
+            "prd-col-vl-401-ac013-x.glb",
+            "prd-col-vl-401-ac014-x.glb",
+            "prd-col-vl-401-ac015-x.glb",
+            "prd-col-vl-401-ac016-x.glb",
+            "prd-col-vl-401-ac017-x.glb",
+            "prd-col-vl-401-ac018-x.glb",
+            "prd-col-vl-401-ac019-x.glb",
+            "prd-col-vl-401-ac020-x.glb",
+            "prd-col-vl-401-ac021-x.glb",
+            "prd-col-vl-401-ac022-x.glb",
+            "prd-col-vl-401-ac023-x.glb",
+            "prd-col-vl-401-ac024-x.glb",
+            "prd-col-vl-401-ac025-x.glb",
+            "prd-col-vl-401-ac026-x.glb",
+            "prd-col-vl-401-ac027-x.glb",
+            "prd-col-vl-401-ac028-x.glb",
+            "prd-col-vl-401-ac029-x.glb",
+            "prd-col-vl-401-ac030-x.glb",
+            "prd-col-vl-401-ac031-x.glb",
+            "prd-col-vl-401-ac032-x.glb",
+            "prd-col-vl-401-ac033-x.glb",
+            "prd-col-vl-401-ac034-x.glb",
+            "prd-col-vl-401-ac035-x.glb"
+          ]
+        }
+      }
+    },
+    "CPP01": {},
+    "CPP02": {},
+    "CPP03": {},
+    "CSO01": {
+      "0001": {
+        "_files": [
+          "prd-cso01-0001-ac001-x.glb"
+        ]
+      },
+      "0002": {
+        "_files": [
+          "prd-cso01-0002-ac001-x.glb",
+          "prd-cso01-0002-sa001.glb"
+        ]
+      }
+    },
+    "CSO02": {},
+    "CVE01": {
+      "D": {
+        "002": {
+          "Condivisibili 2 litri": {
+            "_files": [
+              "prd-cve-d-002-a0001-x.glb"
+            ]
+          },
+          "Costruttivi 2 litri": {
+            "_files": [
+              "prd-cve-d-002-ac001-x.glb",
+              "prd-cve-d-002-s0001-x.glb"
+            ]
+          }
+        },
+        "005": {
+          "Condivisibili 5 litri": {
+            "_files": [
+              "prd-cve-d-005-a0001-x.glb"
+            ]
+          },
+          "Costruttivi 5 litri": {
+            "_files": [
+              "prd-cve-d-005-ac001-x.glb",
+              "prd-cve-d-005-r0001-x.glb",
+              "prd-cve-d-005-s0001-x.glb",
+              "prd-cve-d-005-v0001-x.glb"
+            ]
+          }
+        },
+        "010": {
+          "Condivisibili 10 litri su VL301": {
+            "_files": [
+              "prd-cve-d-010-a0001-x.glb",
+              "prd-cve-d-010-a0001-y.glb",
+              "prd-cve-d-010-a0002-y.glb",
+              "prd-cve-d-010-a0003-y.glb",
+              "prd-cve-d-010-a0004-y.glb"
+            ]
+          },
+          "Costruttivi 10 litri su VL301": {
+            "_files": [
+              "prd-cve-d-010-ac001-x.glb",
+              "prd-cve-d-010-ac001-y.glb",
+              "prd-cve-d-010-ac002-y.glb",
+              "prd-cve-d-010-r0001-x.glb",
+              "prd-cve-d-010-r0002-y.glb",
+              "prd-cve-d-010-s0001-x.glb",
+              "prd-cve-d-010-v0001-x.glb"
+            ]
+          }
+        },
+        "010-1 da definire": {
+          "Costruttivi 10 litri su VL401TR": {
+            "_files": [
+              "cv-e-vl-250-0600-100-s002-x.glb"
+            ]
+          }
+        },
+        "020-D": {
+          "Condivisibili 20-D litri": {
+            "_files": [
+              "prd-cve-d-020-d-a0001-x.glb",
+              "prd-cve-d-020-d-a0002-x.glb"
+            ]
+          },
+          "Costruttivi 20-D litri": {
+            "_files": [
+              "prd-cve-d-020-d-ac001-x.glb",
+              "prd-cve-d-020-d-r0001-x.glb",
+              "prd-cve-d-020-d-s0001-x.glb",
+              "prd-cve-d-020-d-v0001-x.glb"
+            ]
+          }
+        },
+        "025": {
+          "Condivisibili 25 litri": {
+            "_files": [
+              "prd-cve-d-025-a0001-x.glb",
+              "prd-cve-d-025-a0002-x.glb",
+              "prd-cve-d-025-a0003-x.glb",
+              "prd-cve-d-025-a0004-y.glb",
+              "prd-cve-d-025-a0005-y.glb",
+              "prd-cve-d-025-a0006-y.glb",
+              "prd-cve-d-025-a0007-y.glb",
+              "prd-cve-d-025-a0008-x.glb",
+              "prd-cve-d-025-a0009-y_non_usare_come_riferimento.glb",
+              "prd-cve-d-025-a0010-y.glb",
+              "prd-cve-d-025-a0011-y.glb"
+            ]
+          },
+          "Costruttivi 25 litri": {
+            "_files": [
+              "prd-cve-d-025-ac001-y.glb",
+              "prd-cve-d-025-ac002-x.glb",
+              "prd-cve-d-025-ac003-x.glb",
+              "prd-cve-d-025-ac004-y.glb",
+              "prd-cve-d-025-r0001-x.glb",
+              "prd-cve-d-025-r0002-y.glb",
+              "prd-cve-d-025-s0001-x.glb",
+              "prd-cve-d-025-v0001-x.glb"
+            ]
+          }
+        },
+        "025-D": {
+          "Condivisibili 25-D litri": {
+            "_files": [
+              "prd-cve-d-025-d-a0001-x.glb",
+              "prd-cve-d-025-d-a0002-x.glb"
+            ]
+          },
+          "Costruttivi 25 litri dritta": {
+            "_files": [
+              "prd-cve-d-025-d-ac001-x.glb",
+              "prd-cve-d-025-d-r0001-x.glb",
+              "prd-cve-d-025-d-s0001-x.glb",
+              "prd-cve-d-025-d-v0001-x.glb"
+            ]
+          }
+        },
+        "025-D1": {
+          "Condivisibili 25 litri": {
+            "_files": [
+              "prd-cve-d-025-d1-a0001-x.glb"
+            ]
+          },
+          "Costruttivi 25 litri": {
+            "_files": [
+              "prd-cve-d-025-d1-ac001-x.glb",
+              "prd-cve-d-025-d1-r0001-x.glb",
+              "prd-cve-d-025-d1-s0001-x.glb",
+              "prd-cve-d-025-d1-v0001-x.glb"
+            ]
+          }
+        },
+        "025-D2": {
+          "Condivisibili": {
+            "_files": [
+              "prd-cve-d-025-d2-a0001-x.glb"
+            ]
+          },
+          "Costruttivi": {
+            "_files": [
+              "prd-cve-d-025-d2-ac001-x.glb",
+              "prd-cve-d-025-d2-s0001-x.glb",
+              "prd-cve-d-025-d2-v0001-x.glb"
+            ]
+          }
+        },
+        "030-D": {
+          "Condivisibili -030- litri dritta su VL501": {
+            "_files": [
+              "prd-cve-t-030-d-a0001-x.glb",
+              "prd-cve-t-030-d-a0002-x.glb"
+            ]
+          },
+          "Costruttivi -030- litri dritta su VL501": {
+            "_files": [
+              "prd-cve-d-030-d-ac001-x.glb",
+              "prd-cve-d-030-d-ac002-x.glb",
+              "prd-cve-d-030-d-s0001-x.glb",
+              "prd-cve-d-030-d-s0002-x.glb",
+              "prd-cve-d-030-d-v0001-x.glb",
+              "prd-cve-d-030-d-v0002-x.glb"
+            ]
+          }
+        },
+        "035-D-1": {
+          "Condivisibili 35 litri dritta su VL501 a fetta di salame": {
+            "_files": [
+              "prd-cve01-d-035-d-1-a0001-x.glb",
+              "prd-cve01-d-035-d-1-a0002-x.glb"
+            ]
+          },
+          "Costruttivi 35 litri dritta su VL501 a fetta di salame": {
+            "_files": [
+              "prd-cve01-d-035-d-1-ac001-x.glb",
+              "prd-cve01-d-035-d-1-ac002-x.glb",
+              "prd-cve01-d-035-d-1-r0001-x.glb",
+              "prd-cve01-d-035-d-1-r0002-x.glb",
+              "prd-cve01-d-035-d-1-s0001-x.glb",
+              "prd-cve01-d-035-d-1-s0002-x.glb",
+              "prd-cve01-d-035-d-1-v0001-x.glb",
+              "prd-cve01-d-035-d-1-v0002-x.glb"
+            ]
+          }
+        },
+        "050": {
+          "Condivisibili 50 litri": {
+            "_files": [
+              "prd-cve-d-050-a0001-x.glb",
+              "prd-cve-d-050-a0002-x.glb"
+            ]
+          },
+          "Costruttivi 50 litri": {
+            "_files": [
+              "prd-cve-d-050-ac001-x.glb",
+              "prd-cve-d-050-r0001-x.glb",
+              "prd-cve-d-050-r0001-y.glb",
+              "prd-cve-d-050-s0001-x.glb",
+              "prd-cve-d-050-v0001-x.glb"
+            ]
+          }
+        },
+        "050-1": {
+          "Condivisibili 50 litri su VL401TR": {
+            "_files": [
+              "prd-cve-d-050-1-a0001-y.glb",
+              "prd-cve-d-050-1-a0002-y.glb",
+              "prd-cve-d-050-1-a0003-y.glb"
+            ]
+          },
+          "Costruttivi 50 litri su VL401TR": {
+            "_files": [
+              "prd-cve-d-050-1-ac001-y.glb",
+              "prd-cve-d-050-1-ac002-y.glb"
+            ]
+          }
+        },
+        "080": {
+          "Condivisibili 80 litri": {
+            "_files": [
+              "prd-cve-d-080-a0001-x.glb"
+            ]
+          },
+          "Costruttivi 80 litri": {
+            "_files": [
+              "prd-cve-d-080-ac001-x.glb",
+              "prd-cve-d-080-r0001-x.glb",
+              "prd-cve-d-080-s0001-x.glb",
+              "prd-cve-d-080-v0001-x.glb"
+            ]
+          }
+        },
+        "2VL": {
+          "0001": {
+            "_files": [
+              "prd-cve01-d-2vl-0001-ac001-x.glb",
+              "prd-cve01-d-2vl-0001-s0001-x.glb"
+            ]
+          }
+        }
+      },
+      "V": {
+        "005-1": {
+          "Condivisibili 5 litri su VL301": {
+            "_files": [
+              "prd-cve01-v-005-01-a0001-x.glb"
+            ]
+          },
+          "Costruttivi 5 litri su VL301": {
+            "_files": [
+              "prd-cve01-v-005-01-ac001-x.glb",
+              "prd-cve01-v-005-01-s0001-x.glb",
+              "prd-cve01-v-005-01-v0001-x.glb"
+            ]
+          }
+        },
+        "012-D": {
+          "Condivisibili 12 litri dritta su VL501": {
+            "_files": [
+              "prd-cve01-v-012-d-a0001-x.glb"
+            ]
+          },
+          "Costruttivi 12 litri dritta su VL501": {
+            "_files": [
+              "prd-cve01-v-012-d-ac001-x.glb",
+              "prd-cve01-v-012-d-s0001-x.glb",
+              "prd-cve01-v-012-d-v0001-x.glb"
+            ]
+          }
+        },
+        "025-D-1": {
+          "Costruttivi 25 litri dritta su VL501 a fetta di salame": {
+            "_files": [
+              "prd-cve01-v-025-d-1-ac001-a.glb",
+              "prd-cve01-v-025-d-1-s0001-a.glb"
+            ]
+          }
+        },
+        "030-D": {
+          "Costruttivi 30 litri dritta su VL501": {
+            "_files": [
+              "prd-cve01-v-030-d-ac001-a.glb",
+              "prd-cve01-v-030-d-s0001-a.glb"
+            ]
+          }
+        }
+      }
+    },
+    "CVE02": {
+      "0001": {
+        "Condivisibili": {
+          "_files": [
+            "prd-cve02-0001-a0001-x.glb",
+            "prd-cve02-0001-a0002-x.glb"
+          ]
+        },
+        "Costruttivi": {
+          "_files": [
+            "prd-cve02-0001-ac0001-x.glb",
+            "prd-cve02-0001-ac0002-x.glb",
+            "prd-cve02-0001-r0001-x.glb",
+            "prd-cve02-0001-r0002-x.glb",
+            "prd-cve02-0001-s0001-x.glb",
+            "prd-cve02-0001-s0002-x.glb",
+            "prd-cve02-0001-v0001-x.glb",
+            "prd-cve02-0001-v0002-x.glb"
+          ]
+        }
+      },
+      "0002": {
+        "Condivisibili": {
+          "_files": [
+            "prd-cve02-0002-a0001-x.glb"
+          ]
+        },
+        "Costruttivi": {
+          "_files": [
+            "prd-cve02-0002-ac001-x.glb",
+            "prd-cve02-0002-s0001-x.glb",
+            "prd-cve02-0002-v0001-x.glb"
+          ]
+        }
+      },
+      "0003": {
+        "Condivisibili": {
+          "_files": [
+            "prd-cve02-0003-a0001-x.glb"
+          ]
+        },
+        "Costruttivi": {
+          "_files": [
+            "prd-cve02-0003-ac001-x.glb",
+            "prd-cve02-0003-s0001-x.glb"
+          ]
+        }
+      },
+      "0004": {
+        "Condivisibili": {
+          "_files": [
+            "prd-cve02-0004-a0001-x.glb"
+          ]
+        },
+        "Costruttivi": {
+          "_files": [
+            "prd-cve02-0004-ac001-x.glb",
+            "prd-cve02-0004-s0001-x.glb"
+          ]
+        }
+      }
+    },
+    "CVM01": {
+      "0001": {
+        "Costruttivi": {
+          "_files": [
+            "prd-cvm01-0001-ac001-x.glb",
+            "prd-cvm01-0001-s0001-x.glb",
+            "prd-cvm01-0001-v0001-x.glb"
+          ]
+        }
+      },
+      "0002": {
+        "Costruttivi": {
+          "_files": [
+            "prd-cvm01-0002-ac002-x.glb",
+            "prd-cvm01-0002-s0002-x.glb"
+          ]
+        }
+      },
+      "0003": {
+        "_files": [
+          "prd-cvm01-0003-a0002-x.glb"
+        ],
+        "Costruttivi": {
+          "_files": [
+            "prd-cvm01-0003-ac002-x.glb",
+            "prd-cvm01-0003-s0002-x.glb"
+          ]
+        }
+      },
+      "0004": {
+        "_files": [
+          "prd-cvm01-0004-a0001-x.glb"
+        ],
+        "Costruttivi": {
+          "_files": [
+            "prd-cvm01-0004-ac001-x.glb",
+            "prd-cvm01-0004-s0001-x.glb"
+          ]
+        }
+      },
+      "0005": {
+        "Condivisibili": {
+          "_files": [
+            "prd-cvm01-0005-a0001-x.glb"
+          ]
+        },
+        "Costruttivi": {
+          "_files": [
+            "prd-cvm01-0005-ac001-x.glb",
+            "prd-cvm01-0005-s0001-x.glb"
+          ]
+        }
+      },
+      "0006": {
+        "_files": [
+          "prd-cvm01-0006-a0001-x.glb"
+        ],
+        "Costruttivi": {
+          "_files": [
+            "prd-cvm01-0006-ac001-x.glb",
+            "prd-cvm01-0006-s0001-x.glb"
+          ]
+        }
+      }
+    },
+    "CVM02": {},
+    "CVM03": {
+      "0005": {}
+    },
+    "ELC": {
+      "PDF_STEP": {}
+    },
+    "ELC02": {
+      "0001": {
+        "Condivisibili": {
+          "_files": [
+            "prd-elc02-0001-a0001-x.glb"
+          ]
+        },
+        "Costruttivi": {
+          "_files": [
+            "prd-elc02-0001-ac001-x.glb",
+            "prd-elc02-0001-sa001-x.glb"
+          ]
+        }
+      }
+    },
+    "ELP01": {
+      "0001": {
+        "Condivisibili": {
+          "_files": [
+            "prd-elp01-0001-a0001-x.glb"
+          ]
+        },
+        "Costruttivi": {
+          "_files": [
+            "prd-elp01-0001-ac001-x.glb",
+            "prd-elp01-0001-sa001-x.glb"
+          ]
+        }
+      },
+      "0002": {
+        "Condivisibili": {
+          "_files": [
+            "prd-elp01-0002-a0001-x.glb"
+          ]
+        },
+        "Costruttivi": {
+          "_files": [
+            "prd-elp01-0002-ac001-x.glb",
+            "prd-elp01-0002-sa001-x.glb"
+          ]
+        }
+      },
+      "0003": {
+        "_files": [
+          "prd-elp01-0003-a0001-x.glb",
+          "prd-elp01-0003-ac001-x.glb",
+          "prd-elp01-0003-sa001-x.glb"
+        ]
+      }
+    },
+    "ESS01": {
+      "2700": {
+        "Costruttivi altezza 2700": {}
+      },
+      "3000": {},
+      "_files": [
+        "master_ess.glb",
+        "prd-ess-master.glb"
+      ],
+      "0001": {
+        "_files": [
+          "prd-ess01-0001-a0001-x.glb"
+        ]
+      },
+      "PDF_STEP": {}
+    },
+    "FCC": {
+      "0001": {
+        "_files": [
+          "prd-fcc-0001-ac001.glb"
+        ]
+      },
+      "0002": {
+        "_files": [
+          "prd-fcc-0002-ac001.glb"
+        ]
+      },
+      "0003": {
+        "_files": [
+          "prd-fcc-0003-ac001.glb"
+        ]
+      }
+    },
+    "IAS": {
+      "_files": [
+        "ias01.glb"
+      ],
+      "0001": {
+        "_files": [
+          "isole_di_asservimentoiasp0500260.glb"
+        ]
+      },
+      "IAL": {
+        "_files": [
+          "ial-001.glb",
+          "ial-002.glb",
+          "ial-004.glb"
+        ]
+      },
+      "IAR": {
+        "_files": [
+          "iar-001.glb",
+          "iar-002.glb",
+          "iar-004.glb"
+        ]
+      }
+    },
+    "MNR": {
+      "0001": {
+        "_files": [
+          "prd-mnr-0001-ac0001.glb",
+          "prd-mnr-0001-c0001.glb",
+          "prd-mnr-0001-sa0001.glb",
+          "prd-mnr-0001-sa0002.glb"
+        ]
+      },
+      "0002": {
+        "_files": [
+          "pdr-mnr-0002-ac001.glb"
+        ]
+      },
+      "0003": {
+        "_files": [
+          "prd-mnr-0003-ac001-x.glb"
+        ]
+      }
+    },
+    "MTR01": {
+      "020": {
+        "0001": {
+          "Condivisibili": {
+            "_files": [
+              "prd-mtr01-020-0001-a0001-x.glb"
+            ]
+          },
+          "Costruttivi": {
+            "_files": [
+              "prd-mtr01-020-0001-ac001-x.glb",
+              "prd-mtr01-020-0001-sa001-x.glb"
+            ]
+          }
+        },
+        "0002": {
+          "Condivisibili": {
+            "_files": [
+              "prd-mtr01-020-0002-a0001-x.glb"
+            ]
+          },
+          "Costruttivi": {
+            "_files": [
+              "prd-mtr01-020-0002-ac001-x.glb"
+            ]
+          }
+        }
+      },
+      "050": {
+        "0001": {
+          "Condivisibili": {
+            "_files": [
+              "prd-mtr01-050-0001-a0001-x.glb"
+            ]
+          },
+          "Costruttivi": {
+            "_files": [
+              "prd-mtr01-050-0001-ac001-x.glb",
+              "prd-mtr01-050-0001-sa001-x.glb",
+              "prd-mtr01-050-0001_capienza.glb"
+            ]
+          }
+        },
+        "0002": {
+          "_files": [
+            "prd-mtr01-050-0002-a0001-x.glb"
+          ]
+        },
+        "Condivisibili 50 litri": {
+          "_files": [
+            "prd-mtr-050-300-1400-a0001-x.glb"
+          ]
+        },
+        "Costruttivi 50 litri": {}
+      },
+      "060": {
+        "0001": {
+          "Costruttivi": {}
+        },
+        "0002": {
+          "Costruttivi": {}
+        },
+        "0004": {},
+        "0005 SISTEMARE DESCRIZIONI": {},
+        "0006": {
+          "Costruttivi": {}
+        }
+      },
+      "090": {
+        "Condivisibili 90 litri": {},
+        "Costruttivi 90 litri": {}
+      }
+    },
+    "MTR03": {
+      "060": {
+        "0001": {
+          "_files": [
+            "prd-mtr-060-284-1770-a0001-x.glb",
+            "prd-mtr-060-284-1770-sa001-x.glb",
+            "prd-mtr-060-284_capienza.glb"
+          ]
+        }
+      }
+    },
+    "NCA": {
+      "0001": {},
+      "0002": {
+        "_files": [
+          "prd-nca-0002-ac0001.glb"
+        ]
+      },
+      "0003": {
+        "_files": [
+          "prd-nca-0003-a0001.glb"
+        ],
+        "Costruttivi": {}
+      },
+      "0004": {
+        "_files": [
+          "prd-nca-0004-a0001.glb"
+        ],
+        "Costruttivi": {}
+      }
+    },
+    "NCI": {},
+    "NDS01": {
+      "0001": {
+        "Condivisibili": {
+          "_files": [
+            "prd-nds01-0001-a0001-x.glb"
+          ]
+        },
+        "Costruttivi": {
+          "_files": [
+            "prd-nds01-0001-ac001-x.glb"
+          ]
+        }
+      },
+      "0002": {}
+    },
+    "NDS03": {
+      "0001": {
+        "Condivisibili": {
+          "_files": [
+            "prd-nds03-0001-a0001-x.glb"
+          ]
+        },
+        "Costruttivi": {
+          "_files": [
+            "prd-nds03-0001-ac001-x.glb",
+            "prd-nds03-0001-sa001-x.glb"
+          ]
+        }
+      },
+      "0002": {
+        "Condivisibili": {
+          "_files": [
+            "prd-nds03-0002-a0001-x.glb"
+          ]
+        },
+        "Costruttivi": {
+          "_files": [
+            "prd-nds03-0002-ac001-x.glb",
+            "prd-nds03-0002-sa001-x.glb"
+          ]
+        }
+      },
+      "0003": {
+        "Condivisibili": {
+          "_files": [
+            "prd-nds03-0003-a0001-x.glb"
+          ]
+        },
+        "Costruttivi": {}
+      },
+      "0004": {
+        "Costruttivi": {}
+      }
+    },
+    "NDS04": {
+      "0001": {
+        "_files": [
+          "prd-nds04-0001-ac001-x.glb"
+        ]
+      },
+      "0002": {
+        "Condivisibili": {},
+        "Costruttivi": {
+          "_files": [
+            "prd-nds04-0002-ac001-x.glb"
+          ]
+        }
+      }
+    },
+    "NRA01": {
+      "0001": {
+        "_files": [
+          "prd-nra01-0001-ac001.glb"
+        ],
+        "Componenti": {
+          "_files": [
+            "prd-nra01-0001-s0001-x.glb",
+            "prd-nra01-0001-sa001-x.glb",
+            "prd-nra01-0001-sa002.glb"
+          ]
+        }
+      },
+      "0002": {
+        "_files": [
+          "prd-nra01-0002-ac001.glb",
+          "prd-nra01-0002-ac002.glb"
+        ],
+        "Componenti": {
+          "_files": [
+            "prd-nra01-0002-s0001-x.glb",
+            "prd-nra01-0002-s0002-x.glb",
+            "prd-nra01-0002-s0003-x.glb"
+          ]
+        }
+      },
+      "0003": {
+        "_files": [
+          "prd-nra01-0003-ac001.glb"
+        ],
+        "Componenti": {}
+      },
+      "0004": {
+        "_files": [
+          "prd-nra01-0004-ac001.glb"
+        ],
+        "Componenti": {
+          "_files": [
+            "prd-nra01-0004-pv005-x.glb",
+            "prd-nra01-0004-s0001.glb"
+          ]
+        }
+      },
+      "0005": {
+        "_files": [
+          "prd-nra01-0005-ac001.glb"
+        ],
+        "Componenti": {
+          "_files": [
+            "prd-nra01-0005-s0002-x.glb",
+            "prd-nra01-0005-sa002-x.glb"
+          ]
+        }
+      },
+      "0006": {
+        "_files": [
+          "prd-nra01-0006-ac001.glb"
+        ],
+        "Componenti": {
+          "_files": [
+            "prd-nra01-0006-sa001.glb"
+          ]
+        }
+      },
+      "0007": {
+        "_files": [
+          "prd-nra01-0007-ac001.glb"
+        ]
+      },
+      "0008": {
+        "_files": [
+          "prd-nra01-0008-ac001.glb"
+        ],
+        "Componenti": {
+          "_files": [
+            "prd-nra01-0008-sa001-x.glb",
+            "prd-nra01-0008-sa002.glb"
+          ]
+        }
+      },
+      "0009": {
+        "_files": [
+          "prd-nra01-0009-ac001.glb"
+        ],
+        "Componenti": {
+          "_files": [
+            "prd-nra01-0009-sa001-x.glb"
+          ]
+        }
+      },
+      "0010": {
+        "_files": [
+          "prd-nra01-0010-ac001.glb"
+        ],
+        "Componenti": {
+          "_files": [
+            "prd-nra01-0010-sa001-x.glb"
+          ]
+        }
+      },
+      "0011": {
+        "_files": [
+          "prd-nra01-0011-ac001.glb"
+        ],
+        "Componenti": {
+          "_files": [
+            "prd-nra01-0011-sa001-x.glb"
+          ]
+        }
+      },
+      "0012": {
+        "Condivisibili": {
+          "_files": [
+            "prd-nra01-0012-a0001-x.glb"
+          ]
+        },
+        "Costruttivi": {
+          "_files": [
+            "prd-nra01-0012-ac001-x.glb",
+            "prd-nra01-0012-sa001-x.glb"
+          ]
+        }
+      },
+      "0013": {
+        "_files": [
+          "prd-nra-f-090-ac001.glb"
+        ]
+      },
+      "0014": {
+        "_files": [
+          "prd-nra01-0014-ac001.glb"
+        ],
+        "Componenti": {
+          "_files": [
+            "prd-nra01-0014-sa001-x.glb"
+          ]
+        }
+      },
+      "0015": {
+        "_files": [
+          "prd-nra01-0015-ac001.glb"
+        ],
+        "Componenti": {
+          "_files": [
+            "prd-nra01-0015-pv001-x.glb",
+            "prd-nra01-0015-pv002-x.glb",
+            "prd-nra01-0015-sa001-x.glb",
+            "prd-nra01-0015-sa002.glb"
+          ]
+        }
+      },
+      "C": {
+        "200": {
+          "_files": [
+            "prd-nra-c-0200-sa001-x.glb",
+            "prd-nra-c-0200-sa002-x.glb"
+          ]
+        },
+        "060": {
+          "_files": [
+            "prd-nra-c-060-sa001.glb",
+            "prd-nra-c-060-sa002.glb"
+          ]
+        },
+        "090": {
+          "_files": [
+            "prd-nra-c-090-sa001.glb",
+            "prd-nra-c-090-sa002.glb",
+            "prd-nra-c-090-sa003.glb"
+          ]
+        }
+      },
+      "F": {
+        "060": {
+          "_files": [
+            "prd-nra-f-060-sa001.glb",
+            "prd-nra-f-060-sa002.glb",
+            "prd-nra-f-060-sa003.glb",
+            "prd-nra-f-060-sa004.glb"
+          ],
+          "Costruttivi prof. La.60": {
+            "_files": [
+              "prd-nra-f-060-sa001.glb"
+            ]
+          }
+        },
+        "090": {
+          "_files": [
+            "prd-nra-f-090-sa001.glb",
+            "prd-nra-f-090-sa002.glb"
+          ]
+        }
+      }
+    },
+    "NRC01": {
+      "0001": {
+        "_files": [
+          "prd-nrc01-0001-ac001-x.glb",
+          "prd-nrc01-0001-sa001-x.glb"
+        ]
+      },
+      "0002": {
+        "Condivisibili": {
+          "_files": [
+            "prd-nrc01-0002-a0001-x.glb"
+          ]
+        },
+        "Costruttivi": {
+          "_files": [
+            "prd-nrc01-0002-ac001-x.glb"
+          ]
+        }
+      },
+      "0003": {
+        "_files": [
+          "prd-nrc01-0003-ac001-x.glb"
+        ]
+      },
+      "0004": {
+        "_files": [
+          "prd-nrc01-0004-ac001.glb"
+        ]
+      },
+      "0005": {
+        "Costruttivi": {
+          "_files": [
+            "prd-nrc01-0005-ac001-x.glb"
+          ]
+        }
+      },
+      "0006": {
+        "_files": [
+          "prd-nrc01-0006-ac001-x.glb"
+        ]
+      },
+      "0007": {
+        "_files": [
+          "prd-nrc01-0007-ac001-x.glb"
+        ]
+      },
+      "0008": {},
+      "R (NON SALVARE QUI I NUOVI FILE)": {
+        "C": {
+          "Costruttivi Lg. 132": {
+            "_files": [
+              "prd-nrc-r-c-132-ac001.glb",
+              "prd-nrc-r-c-132-ac002.glb"
+            ]
+          }
+        }
+      }
+    },
+    "NRC03": {
+      "0001": {
+        "Condivisibili": {},
+        "Costruttivi": {
+          "_files": [
+            "prd-nrc03-0001-ac001-x.glb"
+          ]
+        }
+      },
+      "0002": {
+        "Condivisibili": {},
+        "Costruttivi": {
+          "_files": [
+            "prd-nrc03-0002-ac001-x.glb"
+          ]
+        }
+      }
+    },
+    "NRC04": {
+      "0001": {
+        "_files": [
+          "prd-nrc04-0001-ac001.glb"
+        ]
+      },
+      "0002": {
+        "_files": [
+          "prd-nrc04-0002-ac001.glb"
+        ]
+      }
+    },
+    "PEP": {
+      "0001": {
+        "_files": [
+          "prd-pep-0001-ac0001.glb"
+        ]
+      },
+      "0002": {
+        "_files": [
+          "prd-pep-0002-ac0001.glb"
+        ]
+      },
+      "0003": {
+        "_files": [
+          "prd-pep-0003-ac0001.glb"
+        ]
+      },
+      "0004": {
+        "_files": [
+          "prd-pep-0004-ac0001.glb"
+        ]
+      },
+      "0005": {
+        "_files": [
+          "prd-pep-0005-ac0001.glb"
+        ]
+      },
+      "0006": {
+        "_files": [
+          "prd-pep-0006-ac0001.glb"
+        ]
+      },
+      "0007": {
+        "_files": [
+          "prd-pep-0007-ac0001 sinistro.glb",
+          "prd-pep-0007-ac0001.glb"
+        ]
+      },
+      "0008": {
+        "_files": [
+          "prd-pep-0008-ac001.glb"
+        ]
+      }
+    },
+    "PRT": {},
+    "RUL-01": {
+      "0001": {
+        "_files": [
+          "prd-rul-01-0001-ac003.glb"
+        ]
+      },
+      "_files": [
+        "prd-rul-01-0001-ac003.glb",
+        "pdm-rul-01-0001-p0010.glb",
+        "pdm-rul-01-0001-p0011.glb",
+        "pdm-rul-01-0001-p0012.glb",
+        "pdm-rul-01-0001-p0013.glb",
+        "pdm-rul-01-0001-p0014.glb",
+        "prd-rul-01-0001-ac003.glb",
+        "prd-rul-01-0001-sa021.glb",
+        "prd-rul-01-0001-sa022.glb",
+        "prd-rul-01-0001-sa023.glb",
+        "prd-rul-01-0001-sa024-c.glb",
+        "prd-rul-01-0001-sa025.glb",
+        "prd-rul-01-0001-sa026-c.glb",
+        "prd-rul-01-0001-sa027-c.glb"
+      ]
+    },
+    "RUL-02": {
+      "0001": {
+        "Costruttivi": {
+          "_files": [
+            "prd-rul-02-0001-ac001.glb"
+          ]
+        }
+      },
+      "0002 VEDI NOTE": {
+        "_files": [
+          "prd-rul-02-0002-ac000.glb",
+          "prd-rul-02-0002-ac001.glb",
+          "prd-rul-02-0002-ac002.glb"
+        ]
+      },
+      "_files": [
+        "prd-rul-02-0001-ac001.glb",
+        "prd-rul-02-0002-ac000.glb",
+        "prd-rul-02-0002-ac001.glb",
+        "prd-rul-02-0002-ac002.glb",
+        "pdm-rul-02-0002-p0002.glb",
+        "pdm-rul-02-0002-p0003.glb",
+        "pdm-rul-02-0002-p0004.glb",
+        "pdm-rul-02-0002-p0005.glb",
+        "pdm-rul-02-0002-p0006.glb",
+        "pdm-rul-02-0002-p0007.glb",
+        "pdm-rul-02-0002-p0008.glb",
+        "pdm-rul-02-0002-p0009.glb",
+        "prd-rul-02-0001-a0001.glb",
+        "prd-rul-02-0001-ac001.glb",
+        "prd-rul-02-0002-ac000.glb",
+        "prd-rul-02-0002-ac001.glb",
+        "prd-rul-02-0002-ac002.glb",
+        "prd-rul-02-0002-p0001.glb",
+        "prd-rul-02-0002-p0010.glb",
+        "prd-rul-02-0002-p0011.glb",
+        "prd-rul-02-0002-p0012.glb",
+        "prd-rul-02-0002-p0013.glb",
+        "prd-rul-02-0002-p0014.glb",
+        "prd-rul-02-0002-p0015.glb",
+        "prd-rul-02-0002-p0016.glb",
+        "prd-rul-02-0002-p0017.glb",
+        "prd-rul-02-0002-sa001.glb",
+        "prd-rul-02-0002-sa002.glb",
+        "prd-rul-02-0002-sa003.glb",
+        "prd-rul-02-0002-sa004.glb",
+        "prd-rul-02-0002-sa005.glb",
+        "prd-rul-02-0002-sa006.glb",
+        "prd-rul-02-0002-sa007.glb",
+        "prd-rul-02-0002-sa008.glb",
+        "prd-rul-02-0002-sa009.glb",
+        "prd-rul-02-0002-sa010.glb",
+        "prd-rul-02-0002-sa011.glb",
+        "prd-rul-02-0002-sa012.glb",
+        "prd-rul-02-0002-sa013.glb",
+        "prd-rul-02-0002-sa014.glb",
+        "prd-rul-02-0002-sa015.glb",
+        "prd-rul-02-0002-sa016.glb",
+        "prd-rul-02-0002-sa017.glb",
+        "prd-rul-02-0002-sa018.glb",
+        "prd-rul-02-0002-sa019.glb",
+        "prd-rul-02-0002-sa020.glb",
+        "prd-rul-02-0002-sa028.glb",
+        "prd-rul-02-0002-sa029.glb",
+        "prd-rul-02-0002-sa030.glb",
+        "prd-rul-02-0002-sa031.glb"
+      ]
+    },
+    "SCS": {
+      "0003": {
+        "_files": [
+          "prd-scs-0003-ac001.glb"
+        ]
+      },
+      "0004": {
+        "_files": [
+          "prd-scs-0004-ac001-x.glb"
+        ]
+      },
+      "0005": {
+        "_files": [
+          "prd-scs-0005-ac000-x.glb"
+        ]
+      },
+      "0006": {
+        "_files": [
+          "prd-scs-0006-ac001-x.glb"
+        ]
+      },
+      "0007": {
+        "_files": [
+          "prd-scs-0007-ac001-x.glb"
+        ]
+      },
+      "0008": {
+        "_files": [
+          "prd-scs-0008-ac001-x.glb"
+        ]
+      },
+      "0009": {
+        "_files": [
+          "prd-scs-0009-ac001-x.glb"
+        ]
+      },
+      "0010": {
+        "_files": [
+          "prd-scs-0010-ac001-x.glb"
+        ]
+      },
+      "0011": {
+        "_files": [
+          "prd-scs-0011-ac001-x.glb"
+        ]
+      },
+      "0012": {
+        "_files": [
+          "prd-scs-0012-ac001-x.glb"
+        ]
+      },
+      "0013": {
+        "_files": [
+          "prd-scs-0013-ac001-x.glb"
+        ]
+      },
+      "0014": {
+        "_files": [
+          "prd-scs-0014-ac001.glb"
+        ]
+      },
+      "0015": {
+        "_files": [
+          "prd-scs-0015-ac002.glb"
+        ]
+      },
+      "0016": {
+        "_files": [
+          "prd-scs-0016-ac001.glb"
+        ]
+      },
+      "0017": {
+        "_files": [
+          "prd-scs-0017-ac001.glb"
+        ]
+      },
+      "0018": {
+        "_files": [
+          "prd-scs-0018-ac001-x.glb"
+        ]
+      },
+      "0019": {
+        "_files": [
+          "prd-scs-0019-ac001.glb"
+        ]
+      },
+      "0020": {
+        "_files": [
+          "prd-scs-0020-ac001.glb"
+        ]
+      },
+      "_files": [
+        "prd-scs-0003-ac001.glb",
+        "prd-scs-0004-ac001-x.glb",
+        "prd-scs-0005-ac000-x.glb",
+        "prd-scs-0006-ac001-x.glb",
+        "prd-scs-0007-ac001-x.glb",
+        "prd-scs-0008-ac001-x.glb",
+        "prd-scs-0009-ac001-x.glb",
+        "prd-scs-0010-ac001-x.glb",
+        "prd-scs-0011-ac001-x.glb",
+        "prd-scs-0012-ac001-x.glb",
+        "prd-scs-0013-ac001-x.glb",
+        "prd-scs-0014-ac001.glb",
+        "prd-scs-0015-ac002.glb",
+        "prd-scs-0016-ac001.glb",
+        "prd-scs-0017-ac001.glb",
+        "prd-scs-0018-ac001-x.glb",
+        "prd-scs-0019-ac001.glb",
+        "prd-scs-0020-ac001.glb",
+        "50125034-000.glb",
+        "prd-scs-0001-a000.glb",
+        "prd-scs-0002-a0001.glb",
+        "prd-scs-0003-ac001.glb",
+        "prd-scs-0003-c0001.glb",
+        "prd-scs-0004-ac001-x.glb",
+        "prd-scs-0004-c0001-x.glb",
+        "prd-scs-0005-ac000-x.glb",
+        "prd-scs-0005-p0002-a.glb",
+        "prd-scs-0005-p0003-c40.glb",
+        "prd-scs-0005-p0004-al.glb",
+        "prd-scs-0005-p0005-al.glb",
+        "prd-scs-0005-p0006-al.glb",
+        "prd-scs-0005-p0007-a.glb",
+        "prd-scs-0005-p0008-a.glb",
+        "prd-scs-0005-sa001-al.glb",
+        "prd-scs-0006-ac001-x.glb",
+        "prd-scs-0006-p0002-x.glb",
+        "prd-scs-0006-p0003-x.glb",
+        "prd-scs-0006-p0004-x.glb",
+        "prd-scs-0006-p0005-x.glb",
+        "prd-scs-0006-p0007-x.glb",
+        "prd-scs-0006-p0008-x.glb",
+        "prd-scs-0006-p0010-x.glb",
+        "prd-scs-0006-p0011-x.glb",
+        "prd-scs-0006-p0012-x.glb",
+        "prd-scs-0006-s0001-a.glb",
+        "prd-scs-0006-sa001-x.glb",
+        "prd-scs-0007-ac001-x.glb",
+        "prd-scs-0007-p0002-x.glb",
+        "prd-scs-0007-p0003-x.glb",
+        "prd-scs-0007-p0004-x.glb",
+        "prd-scs-0007-p0005-x.glb",
+        "prd-scs-0007-p0007-x.glb",
+        "prd-scs-0007-p0008-x.glb",
+        "prd-scs-0007-p0010-x.glb",
+        "prd-scs-0007-p0011-x.glb",
+        "prd-scs-0007-p0012-x.glb",
+        "prd-scs-0007-s0001-a.glb",
+        "prd-scs-0007-sa001-x.glb",
+        "prd-scs-0008-ac001-x.glb",
+        "prd-scs-0008-p0002-x.glb",
+        "prd-scs-0008-p0003-x.glb",
+        "prd-scs-0008-p0004-x.glb",
+        "prd-scs-0008-p0005-x.glb",
+        "prd-scs-0008-p0007-x.glb",
+        "prd-scs-0008-p0008-x.glb",
+        "prd-scs-0008-p0010-x.glb",
+        "prd-scs-0008-p0011-x.glb",
+        "prd-scs-0008-p0012-x.glb",
+        "prd-scs-0008-s0001-a.glb",
+        "prd-scs-0008-sa001-x.glb",
+        "prd-scs-0009-ac001-x.glb",
+        "prd-scs-0009-sa001-x.glb",
+        "prd-scs-0010-ac001-x.glb",
+        "prd-scs-0010-c0001.glb",
+        "prd-scs-0010-p0001-x.glb",
+        "prd-scs-0010-p0002-x.glb",
+        "prd-scs-0010-p0003-x.glb",
+        "prd-scs-0010-p0004-x.glb",
+        "prd-scs-0010-p0005-x.glb",
+        "prd-scs-0010-p0006-x.glb",
+        "prd-scs-0010-p0007-x.glb",
+        "prd-scs-0010-s0001-x.glb",
+        "prd-scs-0010-sa001-x.glb",
+        "prd-scs-0011-ac001-x.glb",
+        "prd-scs-0011-p0001-x.glb",
+        "prd-scs-0011-p0002-x.glb",
+        "prd-scs-0011-p0003-x.glb",
+        "prd-scs-0011-p0004-x.glb",
+        "prd-scs-0011-p0005-x.glb",
+        "prd-scs-0011-p0006-x.glb",
+        "prd-scs-0011-p0007-x.glb",
+        "prd-scs-0011-p0008-x.glb",
+        "prd-scs-0011-p0009-x.glb",
+        "prd-scs-0011-p0010-x.glb",
+        "prd-scs-0011-p0011-x.glb",
+        "prd-scs-0011-p0012-x.glb",
+        "prd-scs-0011-p0013-x.glb",
+        "prd-scs-0011-p0014-x.glb",
+        "prd-scs-0011-p0015-x.glb",
+        "prd-scs-0011-p0016-x.glb",
+        "prd-scs-0011-p0017-x.glb",
+        "prd-scs-0012-ac001-x.glb",
+        "prd-scs-0012-p0001-x.glb",
+        "prd-scs-0012-p0002-x.glb",
+        "prd-scs-0012-p0003-x.glb",
+        "prd-scs-0012-p0004-x.glb",
+        "prd-scs-0012-p0005-x.glb",
+        "prd-scs-0012-p0006-x.glb",
+        "prd-scs-0012-p0007-x.glb",
+        "prd-scs-0012-p0008-x.glb",
+        "prd-scs-0012-p0009-x.glb",
+        "prd-scs-0012-sa001-x.glb",
+        "prd-scs-0013-ac001-x.glb",
+        "prd-scs-0013-sa001-x.glb",
+        "prd-scs-0014-ac001.glb",
+        "prd-scs-0014-p0001-x.glb",
+        "prd-scs-0014-p0003-x.glb",
+        "prd-scs-0014-p0004-x.glb",
+        "prd-scs-0014-p0005-x.glb",
+        "prd-scs-0014-p0006-x.glb",
+        "prd-scs-0014-p0007-x.glb",
+        "prd-scs-0014-p0008-x.glb",
+        "prd-scs-0014-p0009-x.glb",
+        "prd-scs-0014-p0010-x.glb",
+        "prd-scs-0014-p0012-x.glb",
+        "prd-scs-0015-ac002.glb",
+        "prd-scs-0015-p0001-x.glb",
+        "prd-scs-0015-p0002-x.glb",
+        "prd-scs-0016-ac001.glb",
+        "prd-scs-0016-p0001-x.glb",
+        "prd-scs-0016-p0002-x.glb",
+        "prd-scs-0016-p0003-x.glb",
+        "prd-scs-0016-p0004-x.glb",
+        "prd-scs-0016-p0005-x.glb",
+        "prd-scs-0016-p0006-x.glb",
+        "prd-scs-0016-p0007-x.glb",
+        "prd-scs-0016-p0008-x.glb",
+        "prd-scs-0016-p0009-x.glb",
+        "prd-scs-0016-p0010-x.glb",
+        "prd-scs-0016-p0011-x.glb",
+        "prd-scs-0016-p0012-x.glb",
+        "prd-scs-0016-sa001.glb",
+        "prd-scs-0017-ac001.glb",
+        "prd-scs-0017-p0001-x.glb",
+        "prd-scs-0017-p0002-x.glb",
+        "prd-scs-0017-p0003-x.glb",
+        "prd-scs-0017-p0004-x.glb",
+        "prd-scs-0017-p0005-x.glb",
+        "prd-scs-0017-p0006-x.glb",
+        "prd-scs-0017-p0007-x.glb",
+        "prd-scs-0017-p0008-x.glb",
+        "prd-scs-0017-p0009-x.glb",
+        "prd-scs-0017-sa001.glb",
+        "prd-scs-0018-ac001-x.glb",
+        "prd-scs-0018-p0002-x.glb",
+        "prd-scs-0018-p0003-x.glb",
+        "prd-scs-0018-p0005-x.glb",
+        "prd-scs-0018-p0010-x.glb",
+        "prd-scs-0018-p0011-x.glb",
+        "prd-scs-0018-p0012-x.glb",
+        "prd-scs-0018-s0001-a.glb",
+        "prd-scs-0018-sa001-x.glb",
+        "prd-scs-0019-ac001.glb",
+        "prd-scs-0019-p0001-x.glb",
+        "prd-scs-0019-p0002-x.glb",
+        "prd-scs-0019-p0003-x.glb",
+        "prd-scs-0019-p0004-x.glb",
+        "prd-scs-0019-p0005-x.glb",
+        "prd-scs-0019-p0006.glb",
+        "prd-scs-0019-p0007-x.glb",
+        "prd-scs-0019-p0008-x.glb",
+        "prd-scs-0020-ac001.glb",
+        "prd-scs-0020-p0001-x.glb",
+        "prd-scs-0020-p0002-x.glb",
+        "prd-scs-0020-p0003-x.glb",
+        "prd-scs-0020-p0004-x.glb",
+        "prd-scs-0020-sa001.glb"
+      ]
+    },
+    "SFP": {
+      "0001": {
+        "_files": [
+          "prd-sfp-0001-ac001.glb"
+        ]
+      },
+      "0002": {
+        "_files": [
+          "prd-sfp-0002-ac001.glb"
+        ]
+      }
+    },
+    "STR": {
+      "0001": {
+        "_files": [
+          "prd-str-0001-ac001-x.glb"
+        ]
+      },
+      "0002": {
+        "_files": [
+          "prd-str-0002-ac001-x.glb"
+        ]
+      },
+      "0003": {
+        "_files": [
+          "prd-str-0003-ac001-x.glb"
+        ]
+      },
+      "0004": {
+        "_files": [
+          "prd-str-0004-ac001-x.glb"
+        ]
+      },
+      "0005": {
+        "_files": [
+          "prd-str-0005-ac001-x.glb"
+        ]
+      },
+      "0006": {
+        "_files": [
+          "prd-str-0006-ac001-x.glb"
+        ]
+      },
+      "0007": {
+        "_files": [
+          "prd-str-0007-ac001-x.glb"
+        ]
+      },
+      "0008": {
+        "_files": [
+          "prd-str-0008-ac001-x.glb"
+        ]
+      },
+      "0009": {
+        "_files": [
+          "prd-str-0009-ac001-x.glb"
+        ]
+      },
+      "0010": {
+        "_files": [
+          "prd-str-0010-ac001-x.glb"
+        ]
+      },
+      "0011": {
+        "_files": [
+          "prd-str-0011-ac001-x.glb"
+        ]
+      },
+      "0012": {
+        "_files": [
+          "prd-str-0012-ac001-x.glb"
+        ]
+      },
+      "0013": {
+        "_files": [
+          "prd-str-0013-ac001-x.glb"
+        ]
+      },
+      "0014": {
+        "_files": [
+          "prd-str-0014-ac001-x.glb"
+        ]
+      },
+      "0015": {
+        "_files": [
+          "prd-str-0015-ac001-x.glb"
+        ]
+      },
+      "0016": {
+        "_files": [
+          "prd-str-0016-ac001-x.glb"
+        ]
+      },
+      "0017": {
+        "_files": [
+          "prd-str-0017-ac001-x.glb"
+        ]
+      },
+      "0018": {
+        "_files": [
+          "prd-str-0018-ac001-x.glb"
+        ]
+      },
+      "0019": {
+        "_files": [
+          "pdr-str-0019-ac001-x.glb"
+        ]
+      },
+      "0020": {
+        "_files": [
+          "prd-str-0020-ac001-x.glb"
+        ]
+      },
+      "0021": {
+        "_files": [
+          "prd-str-0021-ac001-x.glb"
+        ]
+      },
+      "0022": {
+        "_files": [
+          "prd-str-0022-ac001-x.glb"
+        ]
+      },
+      "0023": {
+        "_files": [
+          "prd-str-0023-ac001-x.glb"
+        ]
+      },
+      "0024": {
+        "_files": [
+          "prd-str-0024-ac001-x.glb"
+        ]
+      },
+      "0025": {
+        "_files": [
+          "prd-str-0025-ac001-x.glb"
+        ]
+      },
+      "0026": {
+        "_files": [
+          "prd-str-0026-ac001-x.glb"
+        ]
+      },
+      "0028": {
+        "_files": [
+          "prd-str-0028-ac001-x.glb"
+        ]
+      },
+      "0029": {
+        "_files": [
+          "prd-str-0029-ac001-x.glb"
+        ]
+      },
+      "0030": {
+        "_files": [
+          "prd-str-0030-ac001-x.glb"
+        ]
+      },
+      "0031": {
+        "_files": [
+          "prd-str-0031-ac001-x.glb"
+        ]
+      },
+      "0032": {
+        "_files": [
+          "prd-str-0032-ac001-x.glb"
+        ]
+      },
+      "0033": {
+        "_files": [
+          "prd-str-0033-ac001-x.glb"
+        ]
+      },
+      "0034": {
+        "_files": [
+          "prd-str-0034-ac001-x.glb"
+        ]
+      },
+      "0035": {
+        "_files": [
+          "prd-str-0035-ac001-x.glb"
+        ]
+      },
+      "0036": {
+        "_files": [
+          "prd-str-0036-ac001-x.glb"
+        ]
+      },
+      "0037": {
+        "_files": [
+          "prd-str-0037-ac001-x.glb",
+          "prd-str-0037-ac002-x.glb"
+        ]
+      },
+      "0038": {
+        "_files": [
+          "prd-str-0038-ac001-x.glb"
+        ]
+      },
+      "0039": {
+        "_files": [
+          "prd-str-0039-ac001-x.glb"
+        ]
+      },
+      "0040": {
+        "_files": [
+          "prd-str-0040-ac001-x.glb"
+        ]
+      },
+      "0041": {
+        "_files": [
+          "prd-str-0041-ac001-x.glb"
+        ]
+      },
+      "0042": {
+        "_files": [
+          "prd-str-0042-ac001-x.glb"
+        ]
+      },
+      "0043": {
+        "_files": [
+          "prd-str-0043-ac001-x.glb"
+        ]
+      },
+      "0044": {
+        "_files": [
+          "prd-str-0044-ac001-x.glb"
+        ]
+      },
+      "0045": {
+        "_files": [
+          "prd-str-0045-ac001-x.glb"
+        ]
+      },
+      "0046": {
+        "_files": [
+          "prd-str-0046-ac001-x.glb"
+        ]
+      },
+      "0047": {
+        "_files": [
+          "prd-str-0047-ac001-x.glb"
+        ]
+      },
+      "0048": {
+        "_files": [
+          "prd-str-0048-ac001-x.glb"
+        ]
+      },
+      "0049": {
+        "_files": [
+          "prd-str-0049-ac001-x.glb"
+        ]
+      },
+      "0050": {
+        "_files": [
+          "prd-str-0050-ac001-x.glb"
+        ]
+      },
+      "0051": {
+        "_files": [
+          "prd-str-0051-ac001-x.glb"
+        ]
+      },
+      "0052": {
+        "_files": [
+          "prd-str-0052-ac001-x.glb"
+        ]
+      },
+      "0053": {
+        "_files": [
+          "prd-str-0053-ac001-x.glb"
+        ]
+      },
+      "0054": {
+        "_files": [
+          "prd-str-0054-ac001.glb"
+        ]
+      },
+      "0055": {
+        "_files": [
+          "prd-str-0055-ac001-x.glb"
+        ]
+      },
+      "0056": {
+        "_files": [
+          "prd-str-0056-ac001-x.glb"
+        ]
+      },
+      "0057": {
+        "_files": [
+          "prd-str-0057-ac001-x.glb"
+        ]
+      },
+      "0058": {
+        "_files": [
+          "prd-str-0058-ac001-x.glb"
+        ]
+      },
+      "0059": {
+        "_files": [
+          "prd-str-0059-ac001-x.glb"
+        ]
+      },
+      "0060": {
+        "_files": [
+          "prd-str-0060-ac001-x.glb"
+        ]
+      },
+      "0061": {
+        "_files": [
+          "prd-str-0061-ac001-x.glb"
+        ]
+      },
+      "0062": {
+        "_files": [
+          "prd-str-0062-ac001-x.glb"
+        ]
+      },
+      "0063": {
+        "_files": [
+          "prd-str-0063-ac001-x.glb"
+        ]
+      },
+      "0064": {
+        "_files": [
+          "prd-str-0064-ac001-x.glb"
+        ]
+      },
+      "0065": {
+        "_files": [
+          "prd-str-0065-ac001-x.glb"
+        ]
+      },
+      "0066": {
+        "_files": [
+          "prd-str-0066-ac001-x.glb"
+        ]
+      },
+      "0067": {
+        "_files": [
+          "prd-str-0067-ac001-x.glb"
+        ]
+      },
+      "0068": {
+        "_files": [
+          "prd-str-0068-ac001-x.glb"
+        ]
+      },
+      "0069": {
+        "_files": [
+          "prd-str-0069-ac001-x.glb"
+        ]
+      },
+      "0070": {
+        "_files": [
+          "prd-str-0070-ac001-x.glb"
+        ]
+      },
+      "0071": {
+        "_files": [
+          "prd-str-0071-ac001-x.glb"
+        ]
+      },
+      "0072": {
+        "_files": [
+          "prd-str-0072-ac001-x.glb"
+        ]
+      },
+      "0073": {
+        "_files": [
+          "prd-str-0073-ac001-x.glb"
+        ]
+      },
+      "0074": {
+        "_files": [
+          "prd-str-0074-ac001-x.glb"
+        ]
+      },
+      "0075": {
+        "_files": [
+          "prd-str-0075-ac001-x.glb"
+        ]
+      },
+      "0076": {
+        "_files": [
+          "prd-str-0076-ac001-x.glb"
+        ]
+      },
+      "0077": {
+        "_files": [
+          "prd-str-0077-ac001-x.glb"
+        ]
+      },
+      "0078": {
+        "_files": [
+          "prd-str-0078-ac001-x.glb"
+        ]
+      },
+      "0079": {
+        "_files": [
+          "prd-str-0079-ac001-x.glb"
+        ]
+      },
+      "0080": {
+        "_files": [
+          "prd-str-0080-ac001-x.glb"
+        ]
+      },
+      "0081": {
+        "_files": [
+          "prd-str-0081-ac001-x.glb"
+        ]
+      },
+      "0082": {
+        "_files": [
+          "prd-str-0082-ac001-x.glb"
+        ]
+      },
+      "0083": {
+        "_files": [
+          "prd-str-0083-ac001-x.glb"
+        ]
+      },
+      "0084": {
+        "_files": [
+          "prd-str-00084-ac001-x.glb"
+        ]
+      },
+      "0085": {
+        "_files": [
+          "prd-str-0085-ac001-x.glb"
+        ]
+      },
+      "0086": {
+        "_files": [
+          "prd-str-0086-ac001-x.glb"
+        ]
+      },
+      "0087": {
+        "_files": [
+          "prd-str-0087-ac001-x.glb"
+        ]
+      },
+      "0089": {
+        "_files": [
+          "prd-str-0089-ac001-x.glb"
+        ]
+      },
+      "0090": {
+        "_files": [
+          "prd-str-0090-ac001-x.glb"
+        ]
+      },
+      "0091": {
+        "_files": [
+          "prd-str-0091-ac001-x.glb"
+        ]
+      },
+      "0092": {
+        "_files": [
+          "prd-str-0092-ac001-x.glb"
+        ]
+      }
+    },
+    "TL01": {},
+    "TL02": {},
+    "TLM01": {
+      "01": {
+        "_files": [
+          "prd-tlm-01-sa001.glb"
+        ]
+      },
+      "02": {
+        "_files": [
+          "prd-tlm-02-sa001.glb"
+        ]
+      }
+    },
+    "TRA01": {
+      "0002": {
+        "_files": [
+          "prd-tra01-0002-ac001.glb"
+        ]
+      },
+      "0003": {
+        "_files": [
+          "prd-tra01-0003-ac001.glb"
+        ]
+      },
+      "_files": [
+        "prd-tra01-0002-ac001.glb",
+        "prd-tra01-0003-ac001.glb",
+        "prd-tra01-0001-sa001.glb",
+        "prd-tra01-0002-ac001.glb",
+        "prd-tra01-0002-p0001-x.sldasm.glb",
+        "prd-tra01-0003-ac001.glb",
+        "prd-tra01-0003-p0001.glb",
+        "prd-tra01-0003-p0002.glb",
+        "prd-tra01-0003-p0003.glb",
+        "prd-tra01-0003-p0004.glb",
+        "prd-tra01-0003-p0005.glb",
+        "prd-tra01-0003-p0006.glb",
+        "prd-tra01-0003-p0007.glb",
+        "prd-tra01-0003-p0008.glb",
+        "prd-tra01-0003-p0009.glb",
+        "prd-tra01-0003-p0010.glb",
+        "prd-tra01-0003-p0011.glb"
+      ]
+    },
+    "TRC01": {
+      "150": {
+        "0001": {
+          "Costruttivi": {
+            "_files": [
+              "prd-trc01-150-0001-ac001-x.glb"
+            ]
+          }
+        }
+      },
+      "035": {
+        "0001": {
+          "Costruttivi": {
+            "_files": [
+              "prd-trc01-035-0001-ac001-x.glb"
+            ]
+          }
+        },
+        "0002": {
+          "Costruttivi": {
+            "_files": [
+              "prd-trc01-035-0002-ac001-x.glb"
+            ]
+          }
+        }
+      },
+      "050": {
+        "0001": {
+          "_files": [
+            "prd-trc01-050-0001-ac001.glb"
+          ]
+        }
+      },
+      "080": {
+        "0001": {
+          "Condivisibili": {},
+          "Costruttivi": {
+            "_files": [
+              "prd-trc01-080-0001-ac001-x.glb"
+            ]
+          }
+        }
+      }
+    },
+    "TRC02": {
+      "0001": {
+        "_files": [
+          "prd-trc02-0001-ac001-x.glb"
+        ]
+      }
+    }
+  }
+}

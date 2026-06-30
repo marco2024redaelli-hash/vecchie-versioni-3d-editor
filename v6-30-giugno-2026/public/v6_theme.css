@@ -1,0 +1,143 @@
+/* ============================================================================
+   v6_theme.css — DECA 3D Editor v6
+   Layer di reskin "Linear-style" per glb_editor.html (e altre pagine), SENZA
+   riscrivere il file da 9600 righe. Ridefinisce le CSS variables esistenti e
+   rifinisce gli elementi più comuni mantenendo i colori DECA.
+
+   COME ABILITARLO
+   ---------------
+   In glb_editor.html, SUBITO DOPO il blocco <style>...</style> nel <head>,
+   aggiungi:
+
+       <link rel="stylesheet" href="v6_theme.css">
+
+   Essendo caricato dopo lo <style> inline, vince a parità di specificità.
+   Per disattivarlo basta rimuovere quella riga: zero modifiche al file editor.
+   Lo stesso link può essere aggiunto a index.html, catalog_page.html,
+   analytics_dashboard.html per uniformare il look.
+============================================================================ */
+
+:root{
+  /* Palette DECA rifinita (cool greys stile Linear, accenti invariati) */
+  --bg-primary:#ffffff;
+  --bg-secondary:#f7f9fc;
+  --bg-tertiary:#eef2f8;
+  --bg-elevated:#e7edf6;
+  --border:#e3e9f2;
+  --border-active:#c41e3a;
+  --text-primary:#0a1424;
+  --text-secondary:#3a4760;
+  --text-muted:#6b7892;
+  --accent:#c41e3a;
+  --accent-hover:#a8182f;
+  --accent-dim:rgba(196,30,58,.10);
+  --blue:#004a99;
+  --blue-hover:#003c7d;
+  --warning:#e8a838;
+  --radius:9px;
+  --radius-lg:14px;
+  --shadow:0 4px 14px rgba(10,20,36,.07),0 1px 3px rgba(10,20,36,.06);
+  --shadow-lg:0 20px 50px rgba(0,74,153,.16);
+  --font:'Inter','Segoe UI',system-ui,sans-serif;
+
+  /* token aggiuntivi v6 */
+  --v6-grad:linear-gradient(100deg,#c41e3a,#004a99);
+  --v6-grad-soft:linear-gradient(100deg,rgba(196,30,58,.12),rgba(0,74,153,.12));
+  --v6-ring:0 0 0 3px rgba(0,74,153,.15);
+}
+
+/* ── Tipografia / smoothing ───────────────────────────────────────────────── */
+body{ -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility; }
+
+/* ── Header brand ─────────────────────────────────────────────────────────── */
+.header-brand h1{ letter-spacing:-.01em; }
+.header-brand img{ border-radius:8px; }
+
+/* ── Bottoni sidebar: più morbidi, primario in gradient DECA ──────────────── */
+.sidebar-btn{
+  border-radius:var(--radius);
+  font-weight:600;
+  transition:transform .12s ease, box-shadow .15s, background .15s, border-color .15s;
+  border:1px solid var(--border);
+}
+.sidebar-btn:hover{ transform:translateY(-1px); box-shadow:var(--shadow); }
+.sidebar-btn:active{ transform:translateY(0); }
+.sidebar-btn.primary{
+  background:var(--v6-grad); color:#fff; border-color:transparent;
+  box-shadow:0 4px 14px rgba(196,30,58,.22);
+}
+.sidebar-btn.primary:hover{ box-shadow:0 8px 22px rgba(0,74,153,.26); }
+.sidebar-btn.mate.active{
+  background:var(--blue); color:#fff; border-color:transparent;
+}
+
+/* ── Property rows / input ────────────────────────────────────────────────── */
+.prop-row input[type="number"],
+.prop-row input[type="text"],
+.prop-row select{
+  border-radius:8px; border:1px solid var(--border);
+  transition:border-color .15s, box-shadow .15s;
+}
+.prop-row input[type="number"]:focus,
+.prop-row input[type="text"]:focus,
+.prop-row select:focus{
+  border-color:var(--blue); box-shadow:var(--v6-ring); outline:none;
+}
+
+/* ── DecAI chat: bolle stile messaggistica moderna ───────────────────────── */
+.decai-msg{
+  border-radius:14px;
+  line-height:1.55;
+  box-shadow:0 1px 2px rgba(10,20,36,.05);
+}
+.decai-msg.user{
+  background:var(--v6-grad)!important; color:#fff!important;
+  border-bottom-right-radius:5px;
+}
+.decai-msg.bot{
+  background:var(--bg-tertiary); color:var(--text-primary);
+  border-bottom-left-radius:5px;
+}
+.decai-msg.bot b{ color:var(--blue-hover); }
+.decai-msg table{ border-radius:10px; overflow:hidden; }
+.decai-msg th{ background:var(--v6-grad-soft); color:var(--text-primary); }
+.decai-accept-btn,
+.decai-reject-btn{ border-radius:8px; font-weight:600; transition:transform .12s ease, filter .15s; }
+.decai-accept-btn:hover,
+.decai-reject-btn:hover{ transform:translateY(-1px); filter:brightness(1.05); }
+.decai-msg-img{ border-radius:10px; border:1px solid var(--border); }
+
+/* ── Tabs (feature panel / analytics) ─────────────────────────────────────── */
+.fp-tab{ border-radius:8px 8px 0 0; transition:background .15s,color .15s; }
+.fp-tab.active{
+  color:var(--accent);
+  box-shadow:inset 0 -2px 0 var(--accent);
+}
+
+/* ── Vote buttons ─────────────────────────────────────────────────────────── */
+.vote-btn, .vote-btn-sm{ border-radius:8px; transition:transform .12s ease,background .15s; }
+.vote-btn:hover, .vote-btn-sm:hover{ transform:translateY(-1px); }
+.vote-btn.voted-up{ color:var(--blue); }
+.vote-btn.voted-down{ color:var(--accent); }
+
+/* ── Save / cancel modal buttons ──────────────────────────────────────────── */
+.btn-save{ background:var(--v6-grad); border:none; color:#fff; border-radius:var(--radius); font-weight:600; }
+.btn-save:hover{ box-shadow:0 8px 20px rgba(0,74,153,.24); }
+.btn-cancel{ border-radius:var(--radius); }
+
+/* ── Scrollbar raffinata (WebKit) ─────────────────────────────────────────── */
+*::-webkit-scrollbar{ width:10px; height:10px; }
+*::-webkit-scrollbar-track{ background:transparent; }
+*::-webkit-scrollbar-thumb{
+  background:#cdd6e6; border-radius:10px; border:2px solid transparent; background-clip:content-box;
+}
+*::-webkit-scrollbar-thumb:hover{ background:#aab6cc; background-clip:content-box; }
+
+/* ── Selezione testo in tinta DECA ────────────────────────────────────────── */
+::selection{ background:rgba(0,74,153,.18); }
+
+/* ── Badge "v6" riutilizzabile (opzionale, aggiungi <span class="v6-badge">v6</span>) ── */
+.v6-badge{
+  display:inline-block; font-size:10px; font-weight:700; letter-spacing:.4px;
+  color:#fff; background:var(--v6-grad); padding:3px 8px; border-radius:6px; vertical-align:middle;
+}
